@@ -1,0 +1,1198 @@
+UN19_1032_em_455	Right Sub Sup Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1044_em_632	Sub NoRel Right Sub Sup Right Right Sub Right Sub Sup Right Right Sub Right Sub Sup Right Right NoRel Right Sub Sup Right Right NoRel NoRel Sub Sup NoRel NoRel Below Right Right Sup Right Right NoRel Right Inside Sup Right Sub
+UN19wb_1111_em_1039	Right Right Right Right Right Right Right Right Right Right Right Sub Right Sub Right Right Right Right Right Right
+UN19_1028_em_394	Sub Right Right Sup NoRel Right Right
+UN19_1005_em_64	Below NoRel Below NoRel Inside NoRel Right Right Right Right Right Right NoRel Below Below NoRel NoRel Right Right Right Right
+UN19_1041_em_597	Right Inside
+UN19_1019_em_256	Right Right
+UN19_1033_em_474	Sub Right Right NoRel NoRel Right Sup Right NoRel NoRel Right Inside
+UN19_1004_em_59	Sub NoRel Inside Inside Below Below Inside
+UN19wb_1105_em_952	Right Sup
+UN19_1047_em_683	Right Sup NoRel Right
+UN19_1016_em_212	Below NoRel Below Right NoRel Right NoRel Sup NoRel NoRel Below Below Below NoRel
+UN19wb_1113_em_1068	Right Right NoRel Right Right Right Right Right NoRel Right
+UN19_1042_em_607	Below Below NoRel NoRel NoRel Right Sub Sup NoRel Sup
+UN19_1026_em_362	Inside Below Right NoRel NoRel Right Right Right Right
+UN19_1019_em_259	Right Sup NoRel Right Inside
+UN19_1006_em_82	Below Sub Sup Right Right NoRel Below Below Below Right NoRel Sub NoRel Sub NoRel Sub Below NoRel Below Sub NoRel Sub Below Below Below Below NoRel Right Sub Right NoRel Sub Right Right NoRel Right Right Right Sup NoRel Sup NoRel Sub Sup
+UN19_1030_em_426	Right Right Right Right
+UN19_1011_em_159	Right Right
+ISICal19_1210_em_874	Right Right
+UN19_1024_em_339	Sup NoRel Right Sup Right Right NoRel Right Right Sup Right Right Right Right
+UN19_1012_em_165	Below Below NoRel Right NoRel Right Below Below Below Below Sup NoRel NoRel Sup
+UN19_1008_em_117	Sup Right NoRel Right Sup Right NoRel Right Sup Right
+UN19wb_1102_em_902	Below Right Sup NoRel Right Right Sup
+UN19_1023_em_324	Right Right Inside Right Right
+UN19_1025_em_351	NoRel Below Below
+UN19_1049_em_709	Below Below Sup NoRel NoRel Sub Right NoRel NoRel NoRel NoRel Right Below Below Below Below NoRel NoRel NoRel NoRel Below Below
+UN19_1024_em_343	NoRel Below
+UN19_1018_em_252	Sup NoRel Right NoRel Below Below Right Sub Right Right Right Right Right Right Right
+ISICal19_1202_em_771	Right Right Right Right Right NoRel Right
+UN19_1042_em_610	Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+ISICal19_1205_em_814	Sup NoRel
+UN19_1004_em_58	Below NoRel Below Below Below NoRel Right Sup NoRel Right Right Sup NoRel
+UN19_1051_em_736	NoRel Below Below Below Below Below
+UN19_1041_em_586	NoRel Below Below Below Below Below
+UN19_1035_em_499	Right Sup Right NoRel Below Below Sub NoRel Right
+UN19_1041_em_590	Right Right
+ISICal19_1207_em_845	Right Right NoRel NoRel NoRel Below Below Below Below
+UN19_1026_em_368	Right Right Right Sup Right NoRel NoRel Sub NoRel Sup NoRel
+UN19_1031_em_435	Sup NoRel
+UN19_1009_em_126	Right Right Right Right Right
+UN19_1034_em_494	Below Below Right Below NoRel Sub NoRel Right Right
+UN19wb_1120_em_1184	Right Right Right Right Right Sub Right NoRel Right Sup NoRel Inside Inside Sub NoRel Right Sup NoRel Right Right
+UN19_1031_em_438	Right NoRel Right Right
+ISICal19_1211_em_887	Right Right Right
+UN19_1031_em_445	Sub Right Right Right Right Right Right Right Right Right Right
+UN19_1032_em_461	Right Right Right Right Right
+UN19_1021_em_285	Below Below NoRel NoRel NoRel NoRel Right NoRel Sup NoRel NoRel Below Below
+UN19wb_1103_em_915	Right Below Below Below Below Right Sup Right Below Below Below
+UN19wb_1103_em_920	Right NoRel Right Right
+UN19_1040_em_579	Right Right Right Right Inside Sup NoRel Right Sup
+UN19_1027_em_386	NoRel Below Below
+UN19_1044_em_644	Sup Right
+UN19_1008_em_115	Right Right Right Right NoRel Right NoRel Sup NoRel NoRel
+UN19_1002_em_28	Right Right Right Right Right Right Sup Right Right Right Right Sup NoRel Right
+UN19wb_1106_em_966	Right Sup Right Right Right
+UN19wb_1109_em_1016	Right Right
+UN19_1022_em_300	Below Below
+UN19_1050_em_720	Right Right Right Right Right Sub Right NoRel Sup NoRel NoRel
+UN19_1034_em_485	Right Right Right Right Right
+UN19_1036_em_514	Below Below Sup
+UN19_1036_em_511	Right Below NoRel Right Sub NoRel Sub Sub NoRel NoRel Right Right Right Sub NoRel NoRel Sub Right
+UN19wb_1105_em_945	Right Right Sup NoRel
+UN19wb_1119_em_1164	Inside Right Right Right Right Sub Right Sup NoRel Inside Inside Right Sup Right Sub NoRel Sup
+UN19_1037_em_538	NoRel Below
+UN19wb_1113_em_1071	Inside NoRel Below Below Below Below Sup
+UN19_1003_em_34	Sub NoRel Right Right Right Right
+UN19wb_1102_em_912	Right Right Right Right Sup NoRel Sub Sub
+UN19wb_1108_em_995	Right Right Right
+UN19_1022_em_307	Right
+UN19_1036_em_520	Right Right Right NoRel Right Right Sub Right
+UN19_1019_em_262	Sub Right Below NoRel Right NoRel Below Below NoRel
+UN19_1017_em_233	Above Right NoRel NoRel Right NoRel Right Below Below Below NoRel Right Right
+UN19_1020_em_277	Right NoRel Inside Sup NoRel Sup
+UN19_1027_em_383	Right NoRel Sup NoRel Below Below Below Below
+UN19_1005_em_74	Sub Right Right NoRel NoRel Below Below
+UN19wb_1119_em_1163	Right Sub Right NoRel Right Right
+UN19_1050_em_733	Right Right Right
+UN19_1009_em_134	Below Right Right Right Right Right Right
+UN19_1001_em_2	Sup NoRel Right Sup
+UN19_1039_em_569	Right NoRel Sup Right
+UN19wb_1103_em_916	Right Right Right
+UN19_1019_em_255	Below Below Below NoRel NoRel Below Below Right NoRel Below Below NoRel NoRel NoRel Below Below Below
+UN19_1010_em_135	Sub NoRel Right Sup NoRel Sub
+UN19_1027_em_376	Sup NoRel Sup Right NoRel Sup NoRel Right Sup NoRel Sup NoRel Sup Right
+UN19_1002_em_15	Sup NoRel Sup
+UN19_1038_em_540	Below NoRel Sub
+UN19_1023_em_327	Right Right Right
+UN19_1037_em_527	Below NoRel Below Right Below Below Below Below NoRel NoRel Below Below Below NoRel Below Below Below Below NoRel NoRel Below Below NoRel NoRel Below Right Below Below
+UN19wb_1108_em_1000	Right Inside
+UN19wb_1105_em_957	Right Right Right Sub Right Right Right NoRel Sup NoRel Right Sup NoRel NoRel Sup NoRel NoRel Right NoRel Below
+UN19_1022_em_303	Below Below Below Below Below
+UN19_1044_em_637	NoRel Below
+UN19wb_1117_em_1137	Sup Below Below NoRel NoRel Right Right NoRel Below Below Below NoRel
+ISICal19_1209_em_866	Right Sub NoRel Right Sub Right Right Sub NoRel Right Sub
+UN19_1030_em_427	Sub Below NoRel Right Right Right Right Right Right Right Right Right Right Sup Right
+UN19_1041_em_589	Right Right Right NoRel Right NoRel Below Below Right Below Right Right Right
+UN19_1003_em_37	Sub NoRel Sup NoRel
+UN19_1049_em_714	Right Right Right Right NoRel Below Below Sup NoRel Sub NoRel Sup NoRel Right
+UN19_1019_em_261	Right Right Right Right Right Right Right Right
+UN19_1032_em_458	NoRel Inside Inside Right Right
+UN19wb_1118_em_1142	Below Right Right Right Inside Right Right Right Right Right Inside Right Right Right Right Right Right Right Inside Inside Right
+UN19_1035_em_500	Below Right Right Right Below NoRel Right Below Right Right NoRel Right Right Right Right Sub NoRel Right NoRel Below Below Below Below Below NoRel Below Below Inside Inside Right
+ISICal19_1207_em_840	Right Right
+UN19wb_1117_em_1139	Sub Right Right NoRel Sup Below NoRel Below Below Below NoRel Inside Below Inside NoRel Right Right Sup NoRel Below NoRel NoRel Below Below Below Below Below Below Below Right
+UN19_1007_em_101	Sub Right NoRel Right Sub Right NoRel Right Sub Right NoRel Right
+UN19wb_1112_em_1056	Right Right Right Right Right Right NoRel Below NoRel Below
+ISICal19_1210_em_870	Below Below NoRel Below NoRel Below Below Below NoRel NoRel Sub Below Sup
+UN19_1034_em_490	Sup NoRel NoRel NoRel Sub Right NoRel Below NoRel Right Sup Sub
+UN19wb_1115_em_1103	NoRel Below Below Below
+UN19_1037_em_530	Right Right Right Right Right NoRel NoRel Below NoRel Below Right Right
+ISICal19_1207_em_850	Below Below NoRel Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1013_em_184	Right
+UN19wb_1105_em_947	Right Right
+ISICal19_1206_em_835	Right Right
+UN19_1046_em_674	Right NoRel
+UN19_1031_em_444	Right NoRel NoRel Inside Below Below NoRel Right Right NoRel Below Below NoRel
+UN19_1027_em_378	Right Below Right NoRel Right Right Right
+UN19wb_1111_em_1049	Sup Right NoRel NoRel Right Below Right NoRel Right Sup Right NoRel Sup Right
+ISICal19_1210_em_881	Right Right Inside Below Below
+UN19_1044_em_630	Right Right
+UN19_1044_em_634	Right Right Right Right Right
+UN19wb_1107_em_976	Right Right Right Right
+ISICal19_1206_em_834	Sup NoRel NoRel Sup NoRel Sup Right NoRel NoRel Sup
+UN19wb_1112_em_1051	Below Below NoRel Right Sup NoRel Right Right Right Right Right
+UN19_1042_em_609	Right Sup Right Right Right Right
+UN19_1023_em_316	Below Below Below Below
+UN19_1036_em_523	Sup Right Right NoRel Right NoRel Right Right Right Right Right Sup Right Right
+UN19_1008_em_106	Inside Right
+UN19_1007_em_91	Inside Below Below NoRel NoRel Right Sup Below Below Below Below NoRel
+UN19_1042_em_605	Right Right Right Right NoRel Below Below Right NoRel Inside Right Inside Right
+UN19_1004_em_57	Sub Right Right NoRel NoRel Below Below Below Below Inside NoRel Right Sub NoRel Right Right
+UN19_1003_em_40	Below Below Below NoRel Sup NoRel Right Right Right
+UN19wb_1104_em_937	Sub Right Right NoRel Below Below Right Right Right
+UN19_1018_em_242	Sub NoRel Right Sub Right Right Sub Right Right Sub Right Right Right Right Right Right
+UN19_1034_em_484	Below Below Below Below Below
+UN19_1044_em_635	Right Sup Below Below Right Right Sup Below Below Below Below
+UN19_1029_em_418	NoRel NoRel Below Below Right NoRel Right NoRel Below Below Right Right NoRel Below Below
+UN19_1028_em_398	Sub NoRel Right Right Sub NoRel Right Right Sub NoRel Right Right Sub Right Right Right
+UN19_1003_em_38	Sup Right NoRel NoRel Sup NoRel NoRel NoRel NoRel Below NoRel
+UN19_1019_em_267	Inside Below Below Below Below
+UN19wb_1117_em_1128	Inside Right Right NoRel NoRel Below NoRel Right Sub Right Inside Below Below Below Sup NoRel Below Below NoRel
+UN19_1012_em_179	Right Right Right Right Right Right Inside Inside Right Right Inside Inside Right Right Right Right Right Right Right Inside Inside Right
+UN19_1038_em_550	Inside Right NoRel
+UN19_1028_em_390	Sub Right
+UN19_1034_em_483	Right Right NoRel Right Right Right Below Inside Sup
+UN19_1033_em_466	Right Right Right Right Sub Right Right Right Sub Right
+UN19_1011_em_155	Right Sup NoRel NoRel Right Right Right NoRel Right
+UN19_1051_em_744	Right Right Right Right Sub NoRel Right Sub NoRel Right Right Right Sub Sup Right Sub Sup Right Right Right
+ISICal19_1211_em_891	Right Right Right Right Right Sub NoRel NoRel Below Below Sup Sub NoRel Right Right Sub NoRel Right Sub Sup Sup Below Below Below
+UN19_1012_em_175	Right Right Right Right
+UN19wb_1121_em_1197	Right Right Right Right Right Right Right Sub Right Right Right Sub Right Right
+UN19_1018_em_251	Right Right Right Right Right Right Right
+UN19_1051_em_739	Right NoRel NoRel Below Below
+UN19wb_1108_em_991	Right NoRel Right Right Sub NoRel Right Right Right
+UN19_1009_em_131	Right Right Right Right Right Right Right Right Right Right Right Right
+UN19wb_1114_em_1088	Right Right Right NoRel Right Right
+UN19_1042_em_614	Inside Right Right Right NoRel Below Sup Right NoRel NoRel Sub NoRel Sup
+UN19_1042_em_601	Right Right Right
+ISICal19_1204_em_796	Sup NoRel Right Right Right Right NoRel Right Sub Right Right Right Right Right Sub NoRel NoRel Sub NoRel NoRel NoRel Sup Below NoRel NoRel Below Below Below Below Below Sub Below Below
+UN19_1020_em_273	Right Right Right Right Right Right
+UN19_1043_em_615	Inside Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1037_em_537	Right Right
+UN19_1008_em_110	Sub
+UN19_1020_em_283	NoRel Below
+UN19_1027_em_379	Right Inside
+ISICal19_1204_em_799	Right Right
+UN19_1011_em_151	Right Inside Right Right NoRel Below Below NoRel Sub NoRel Right Sub Sup Right Below Below
+UN19_1035_em_495	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Below Below Right
+UN19_1048_em_702	Sup Right Right NoRel Right Right Sup NoRel Right Sup
+UN19_1039_em_556	Right Right Right Right Right Right Right Right Right Right
+UN19_1011_em_153	Inside NoRel Right Right Sub Right NoRel Below Below Below Below
+UN19_1008_em_119	Sub Sub NoRel Right Right Right Right Right NoRel Below Below Below NoRel Right NoRel Below NoRel Below Below Below Below Below Below NoRel Below
+UN19_1035_em_498	Sup NoRel NoRel Inside Inside Right Right
+UN19_1008_em_118	Right Right Right Right Right
+UN19_1046_em_670	Right Sup
+ISICal19_1203_em_793	Sub Right
+UN19_1037_em_531	Right Right Right
+UN19wb_1108_em_998	Right Right Sub Right Right Right Sub
+UN19_1031_em_442	Right NoRel Below Below Sub NoRel NoRel Below Below Sub NoRel NoRel NoRel Below Sup NoRel NoRel Below Below Above NoRel NoRel Below Below Right
+UN19_1011_em_160	Sub Right Right Sub Right Right Sub
+UN19_1028_em_391	NoRel NoRel Below Below Below Below
+UN19_1024_em_340	Below Below Sub NoRel Below Below NoRel Sup Right
+UN19_1049_em_718	Right Sub NoRel Right Right
+UN19_1024_em_333	Below Below Right NoRel Sup NoRel Right Right Right Right Right
+UN19wb_1113_em_1066	Right Right Right
+UN19_1018_em_245	Sup NoRel Sup
+ISICal19_1204_em_801	Below NoRel NoRel Sup Below Below Inside Below NoRel NoRel NoRel NoRel Below Below Below Below Below NoRel Sup
+UN19wb_1119_em_1162	Right Right Right Right Right Right Right Sup NoRel Right Right Right Right Right Sup NoRel Right Right Right Sup NoRel Right Right Right Right Right Right Right
+UN19wb_1115_em_1108	Right Right Right Right Sub NoRel Right Sub NoRel Right Sub NoRel Right Right Sub NoRel Right Sub Right
+UN19_1051_em_740	Right Right
+UN19_1013_em_190	Right Right Right Sup NoRel Right Right
+UN19wb_1117_em_1133	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1038_em_545	Below Below Below Below Below Sup NoRel Below Below NoRel Below NoRel Below Below Below Below Sup
+UN19_1045_em_654	Right Below Below NoRel Below
+ISICal19_1206_em_838	Right NoRel Below Below NoRel Right Right
+UN19_1016_em_221	Below NoRel Below NoRel NoRel Below Below Below Below NoRel NoRel Sup NoRel Below Below Inside Below Below Below Below Below NoRel
+UN19_1035_em_504	Right Right Below Below NoRel NoRel
+UN19_1025_em_358	Right Right Right Right Right Right Right Right Right
+UN19wb_1119_em_1165	Right Sub Below Below NoRel Right
+UN19_1051_em_741	Sup NoRel Right
+UN19_1047_em_675	Right Sup NoRel NoRel Right Right Sup NoRel NoRel Right
+UN19_1033_em_465	Right Right
+UN19wb_1115_em_1102	Below Below NoRel NoRel Below Below
+UN19_1029_em_410	Sup NoRel Right Sup Right NoRel Right
+UN19_1017_em_239	Below Below Right Right NoRel NoRel NoRel NoRel Below Below Below Right NoRel Sub
+UN19_1006_em_81	Sup NoRel Right NoRel
+UN19wb_1113_em_1077	Right Inside
+UN19_1038_em_552	Below Below Below Right Right Right NoRel Below Below NoRel Right
+UN19_1017_em_227	Sup NoRel Right Sup
+ISICal19_1202_em_775	Below Below NoRel Right Sup NoRel Right Sup NoRel
+ISICal19_1207_em_842	Sub NoRel NoRel Below Below Right NoRel
+UN19wb_1112_em_1058	Right Right Right
+UN19_1019_em_257	Right Right Right Right Right Sup Right Right NoRel Right Right Right Right Sup NoRel Sup NoRel Right NoRel
+ISICal19_1210_em_879	Right Right Right
+UN19wb_1103_em_927	Right Sub Right Right Right
+UN19wb_1117_em_1135	Sub Right Right NoRel Right Right Right NoRel Sub Right Right NoRel Sup NoRel NoRel NoRel NoRel NoRel Right Sub
+UN19_1045_em_649	Right Right NoRel Below Below
+UN19_1005_em_68	Below NoRel Right Sup NoRel Below NoRel Below Below Sup Right NoRel Below Below NoRel NoRel Right
+UN19wb_1112_em_1050	Sup Right Below Below Below NoRel Sub Below NoRel Below Right NoRel Below Below Below NoRel Below Below Below NoRel Sup Sup NoRel Below Below Below Below
+UN19wb_1103_em_919	Right Right Right Right NoRel Below Right Sup Right Sub
+UN19wb_1120_em_1178	Right Right Right
+UN19_1013_em_192	Right Right Right Right Right Right Right Right Right Right
+UN19wb_1109_em_1014	Right NoRel NoRel Below Below Inside Below Below
+UN19_1012_em_172	Right Sub Right NoRel Right Right NoRel NoRel Right
+UN19wb_1115_em_1100	Below Below Below Below NoRel Right Right Right Right Right
+ISICal19_1209_em_863	Below Below Below Below Below Below NoRel Sup NoRel Right Below
+UN19_1019_em_258	Sub NoRel Right Right Right Right Sup NoRel Right Right NoRel Right
+ISICal19_1206_em_830	Right Right Sub NoRel Right Sub Right Right Right Sub Right Right Right Right Right Right Right Right NoRel Sup Below Right Sup Right Right Right Sub NoRel Right Right Right Right Right
+ISICal19_1201_em_757	Below Right Below Below Below
+UN19_1018_em_250	Right Right
+UN19_1016_em_223	Sub Right Right Right Sub NoRel NoRel Sub NoRel Sub Right Right Right Right
+UN19_1026_em_374	Below Below NoRel NoRel Below Below
+UN19_1008_em_116	Right Right Right Right
+UN19_1047_em_685	Sub NoRel Right Sup NoRel NoRel Right Inside Inside Below NoRel Right Sub Below
+UN19_1020_em_281	Below NoRel Below Below Below NoRel NoRel Below Below Below Right Right
+UN19_1016_em_211	Right Right
+UN19_1032_em_457	Right Sup NoRel Right Sub NoRel Right Right Right Right Sup NoRel Right Right Right Right Right Right Right
+UN19wb_1109_em_1006	Right NoRel Below Below
+UN19_1009_em_128	Right Right Right Right
+UN19wb_1120_em_1173	Right Right Right Right Right Right Right Sub NoRel Right Right Sub Right Sup NoRel Sub
+ISICal19_1201_em_750	NoRel NoRel Below Below Right
+UN19wb_1111_em_1037	Below Right Right Right Sub Below Below Right NoRel Right Right Right Right Below Below Sub NoRel Below Below Right Right Sup NoRel
+UN19_1015_em_196	Sub NoRel Right Sub Right Right NoRel NoRel Below Below NoRel NoRel Below Inside NoRel Below Right Sup
+UN19_1030_em_423	Right Inside Inside
+UN19_1034_em_482	Right Right Right Right Right Right Right
+UN19_1049_em_719	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1011_em_150	Right Right Right Right Right
+UN19wb_1116_em_1119	Right Right Right Right Right Right Right Right NoRel Below Below NoRel
+UN19_1001_em_4	Sub Right Sub NoRel Right Sub NoRel Right NoRel Right Sub
+UN19_1011_em_157	Sup NoRel NoRel NoRel Sup NoRel NoRel NoRel NoRel NoRel NoRel Below Sup
+UN19wb_1106_em_961	Sub Inside Inside Below Sup Right
+ISICal19_1202_em_776	Right Right Inside
+UN19_1028_em_397	Right Right Right Right NoRel NoRel Right Inside Inside
+UN19wb_1121_em_1192	Below Below NoRel Right NoRel Sub Sup Right Right Right Right Right
+UN19wb_1117_em_1138	NoRel Below Below
+UN19_1027_em_382	Right Right Right Right Right Right
+UN19wb_1113_em_1073	Inside Right Right Inside Right Right
+ISICal19_1211_em_890	Right Right Right NoRel Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19wb_1106_em_974	Right Right Sub Right Sup NoRel Right Sub Right Right NoRel Below NoRel Below
+UN19_1021_em_290	Sup NoRel Right Right
+UN19_1027_em_380	Right Right
+UN19_1039_em_567	Right Right Right Right
+UN19_1026_em_364	Right Right Right Right Right Right Right Right Right Right
+UN19wb_1112_em_1061	Inside Inside
+ISICal19_1201_em_756	Below Right Right NoRel Below Below Below Below Below Right Right Right Sup Inside
+UN19_1039_em_568	Right Right
+UN19_1046_em_672	Right Right NoRel Right Right Right Sup Right
+UN19wb_1114_em_1084	Right Right
+UN19_1028_em_404	Right Right Right Right Right Right Sub NoRel Right Right Right Right Right Right Sub Right Right Right Right Right Right Right
+UN19_1018_em_241	Right Right Right Right Right
+UN19_1043_em_616	Sub Right
+ISICal19_1206_em_837	Right Right Right Right Below NoRel Below Below Right Below Right Right NoRel Right
+UN19_1010_em_146	Right Right
+UN19_1031_em_440	Right Right Right Right Right Sub NoRel Right Sub NoRel Sub Right Sub NoRel NoRel NoRel Right Below
+UN19wb_1111_em_1043	Right Right
+UN19_1017_em_238	Sup Right Inside
+UN19wb_1117_em_1125	Sup Right Right Sub NoRel Right Sub Sup Right Sub
+UN19wb_1106_em_970	Sup NoRel Right Sup NoRel Right NoRel NoRel Right Sup
+UN19wb_1119_em_1159	Right Right Right Right Right Right Right Right Right
+UN19_1023_em_318	Below Below Right NoRel Right Sub Right Right NoRel Below Below NoRel Sub Right Right Inside Right Right Right Right Right Right
+UN19_1010_em_137	Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1008_em_109	Right Right
+ISICal19_1210_em_872	Right
+UN19_1020_em_270	Below Below Right Right NoRel Right Right Right Right Right
+UN19_1026_em_365	Sup Right Right Right Right Right Right Right Right Right Right Right
+UN19_1002_em_29	Sup NoRel Sup NoRel Right Right Right Sup NoRel Right Right Right Right Right Right Right
+UN19_1050_em_729	Right Right Inside
+UN19_1031_em_436	Sup NoRel Right Sup NoRel Right Right Sup Sub Right
+UN19_1020_em_278	Right Right Sub NoRel Right Sub Right Right Right Right Right Right
+ISICal19_1206_em_828	Below NoRel Sup NoRel Below Below Below NoRel NoRel Below Below Sub NoRel Right
+UN19_1043_em_620	Right Right
+UN19_1026_em_373	Right NoRel Sup Inside Inside NoRel
+UN19_1015_em_199	Below NoRel NoRel Below Below Below Below Below Below Below Below Below Below Below NoRel
+UN19_1032_em_450	Sup NoRel Right Right Sup Right NoRel Sup NoRel Below Below Below Below Below NoRel Right Right Right Sub Below Below Below Below NoRel
+UN19_1045_em_645	Sub Inside Inside Below Below Below Below NoRel Sup
+UN19wb_1114_em_1080	Right
+UN19wb_1110_em_1034	Right Sup Right
+ISICal19_1205_em_822	Below Right NoRel NoRel NoRel Sub Sup Right NoRel Right Sup NoRel NoRel Right Right Right NoRel
+UN19_1041_em_588	Right Right Right Right
+UN19_1039_em_562	Sup Right Right NoRel Right Sup NoRel Right Sup
+UN19wb_1108_em_997	Right Sub Sup Right Right Right Right Sub Sup Right Sub Sup Right Right Right Right Right
+UN19_1007_em_103	Sup NoRel NoRel NoRel Below NoRel Below Below Below Below Below NoRel Below Below Below Below Below Below
+UN19_1025_em_347	Below NoRel Right NoRel
+UN19_1031_em_439	Right NoRel Sup NoRel NoRel NoRel Right NoRel Right NoRel NoRel
+UN19_1003_em_36	Sub NoRel Sub NoRel Right Sub NoRel Sub Right Right
+ISICal19_1202_em_765	Sup NoRel Sup NoRel Sup
+UN19_1049_em_712	Right Right Sup NoRel Right Right Right Sup NoRel NoRel Right Right Sup NoRel Right
+UN19_1049_em_705	Right Sup Right Right Sup NoRel Sup NoRel Right
+UN19_1018_em_243	NoRel NoRel Below Below Below Below
+UN19wb_1116_em_1117	Below Sup Right NoRel NoRel Right Sup Right
+UN19_1027_em_388	Right NoRel NoRel Below Right Right NoRel Below Below
+UN19_1002_em_27	Sup NoRel Right Right Right Right Right NoRel Below Below Right Right Right Right Right Right Right Right Right Right Right Right Right Right Inside
+UN19_1040_em_571	Right Right Right Right Right
+UN19_1003_em_43	Sub NoRel Right NoRel Right Sub Right NoRel Sub
+UN19_1040_em_584	Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19wb_1113_em_1076	Right NoRel NoRel Below NoRel Sup NoRel Below Inside Right Below Right
+UN19_1045_em_646	Sub NoRel NoRel NoRel Below Below Below Below Below Right
+UN19_1024_em_332	Right Right NoRel Sup Below Below NoRel Right Sup NoRel Sup Right Right Right Right Right Right Right Right
+UN19_1040_em_580	Inside Below Below
+UN19_1036_em_510	Sup NoRel Sup
+UN19wb_1120_em_1170	Right Right Right Sup NoRel Right NoRel Right Right Right Right Right Right Right Right Sup NoRel Right
+UN19_1040_em_581	Below NoRel
+ISICal19_1209_em_865	Inside Right Right
+UN19_1019_em_265	Right Right Right Right
+ISICal19_1211_em_889	Below Below Below Right Right
+UN19_1050_em_723	Below Below NoRel NoRel Below Below
+UN19_1024_em_335	Below Right Right NoRel NoRel Below Right Sub NoRel Right
+UN19_1007_em_90	Below Below NoRel NoRel Below Below Below NoRel
+UN19wb_1104_em_934	Sup NoRel Right Right Sup NoRel Right Sup Right Right Right Right
+UN19_1010_em_149	Below Below NoRel Right Right Right Right Right NoRel
+UN19wb_1109_em_1011	Right Sup Right Right Right Right
+UN19wb_1117_em_1127	NoRel Below Below
+UN19wb_1109_em_1012	Below Sup Sub NoRel NoRel Sup Right Right Right Right Sup NoRel Sup NoRel Right Right Right Sup Right NoRel NoRel Right Right Right Sup NoRel Sup NoRel Right Right Right Sup NoRel NoRel
+UN19_1037_em_532	Right Right Right Right NoRel Right
+UN19_1036_em_519	Sub NoRel Below Below Right NoRel NoRel
+UN19_1007_em_100	Below NoRel Sup Right NoRel NoRel Below Below NoRel Below NoRel Below Right Right Sup
+UN19_1023_em_321	Right Right Right
+UN19_1033_em_472	Sub Right Right
+UN19_1005_em_70	Sub Sup Right
+UN19wb_1111_em_1038	Right NoRel NoRel Below Right Below NoRel Right
+UN19wb_1107_em_987	NoRel Below Below Below Below Below
+UN19_1046_em_668	Right Right Right Right NoRel Below Inside Below NoRel Below Below Right Sup Below Below Below Below Below
+ISICal19_1201_em_761	Sub Below NoRel Right Sub Below NoRel Right Sub Sup NoRel Right Sub NoRel NoRel Right
+UN19wb_1107_em_986	Sup NoRel Right Right Sup NoRel Right Right
+UN19wb_1115_em_1101	Sup NoRel Sup NoRel Right Sup Right Right
+UN19_1036_em_518	Below NoRel Inside Inside Below Below Inside
+UN19_1010_em_145	Sup Right Right NoRel Right Sup Right NoRel Right Sup Right
+UN19_1037_em_525	Sup NoRel NoRel Right Sup Below NoRel Right Sup NoRel NoRel Right Sup NoRel NoRel NoRel
+UN19wb_1120_em_1171	Right Right Right
+UN19_1004_em_52	Below NoRel Below NoRel Below Below Below Inside NoRel Below Below Below
+UN19wb_1115_em_1098	Right Sup NoRel Sub NoRel Sup NoRel Right Right Right Sup Right Right Right Right Right
+UN19_1005_em_63	Sup NoRel Right Sup
+UN19wb_1108_em_993	Sup NoRel NoRel Sup
+UN19_1012_em_178	Below Below Right Right Sub Below Below Below Below Sub Sup NoRel Right Sup
+UN19_1041_em_596	Right Right Sup NoRel
+UN19_1034_em_493	NoRel NoRel Right NoRel Sup NoRel Right NoRel
+UN19_1046_em_673	Below Sub Sup NoRel Sup Sub NoRel NoRel Sub Right Sup NoRel Right
+ISICal19_1203_em_789	Right Right Right Right Right Below Below Below Below Right Right Right
+UN19_1001_em_14	Below NoRel Sub Below NoRel Sub Below NoRel NoRel
+UN19_1024_em_330	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Sup
+UN19wb_1114_em_1086	Right Right Right Right Right Right Right Right
+ISICal19_1206_em_825	Right NoRel Below Sup NoRel Below Below NoRel
+UN19wb_1105_em_948	Right NoRel Below NoRel Below Below Below Below NoRel Below
+UN19_1015_em_207	Right Right
+UN19_1031_em_447	Right NoRel Below Below Below NoRel NoRel Below Below
+UN19wb_1115_em_1096	Sup Right Right NoRel Below Inside Sup NoRel Sup
+ISICal19_1204_em_795	Right Right Sup NoRel Right Right Right
+ISICal19_1205_em_824	Right Sub Right Right Right Right NoRel Right Right Right Right Sub NoRel
+ISICal19_1201_em_751	Sup NoRel Right Right Right Right Right Right Right Right Right Right Right Right Sup Right
+UN19_1004_em_47	NoRel Below Below
+UN19wb_1107_em_979	Sup NoRel Right Right Sup NoRel Right Right
+UN19_1041_em_593	NoRel Below
+ISICal19_1204_em_802	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Inside
+ISICal19_1211_em_899	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1004_em_56	NoRel Below Below Below Right
+UN19_1011_em_154	NoRel Inside Sub Below Right Right NoRel Below NoRel Right Right Right Right Right NoRel Right Sup Right Right NoRel NoRel Right Sup Below Below Below NoRel NoRel NoRel Sub Right
+UN19_1029_em_415	Right Right Sub NoRel Sub NoRel Right Right Right NoRel NoRel Below Below Right NoRel Sup NoRel NoRel Below Inside Inside Below Below Below NoRel NoRel Right Right Sub Right Right
+UN19wb_1105_em_955	NoRel Below Below Below NoRel Below Below Below
+UN19_1022_em_309	Right Right Right
+ISICal19_1202_em_772	Sup NoRel Right Sup NoRel Right Sup
+UN19_1015_em_203	Right Right Right Right Right
+UN19_1049_em_708	Right Sub NoRel Below Below Below Below Right NoRel NoRel Below Below Below Below NoRel NoRel Below Below Below Below Below Below NoRel NoRel NoRel Sup Below Below Below NoRel
+UN19_1015_em_206	Below Sup NoRel Sup NoRel Right Right NoRel NoRel Sup NoRel Right Right NoRel NoRel Sup NoRel Right Sub NoRel NoRel
+UN19_1002_em_23	Right Right
+UN19_1039_em_555	Right Right Right Right Right Right Inside Inside Right Inside Right Right NoRel Right Right Inside Inside Right Inside Right Right
+UN19_1015_em_201	Right Right Right Right
+UN19wb_1118_em_1151	Right Right NoRel Right Right Right Right Right Right Right
+UN19_1040_em_583	Right Right Right
+UN19_1019_em_269	Below Below Below NoRel Right NoRel Below Below NoRel Sup Right
+ISICal19_1204_em_804	Right Right Right Right Right Right
+UN19_1029_em_419	Right Right Right Right Right Right Right Right Sub
+UN19wb_1105_em_949	Inside Inside
+UN19_1048_em_701	Right Right Sup Right NoRel Sup Right
+UN19wb_1119_em_1167	Right Sup NoRel Sup NoRel Sup NoRel Sup NoRel Sup NoRel
+UN19wb_1115_em_1107	Below Below NoRel Right Right Below Below Below Below NoRel Right Sup Right
+UN19_1036_em_516	Sub Right Right Right Right Right Sub Right NoRel Below Right Right NoRel Right Right Right Sub NoRel Sub NoRel
+UN19_1030_em_434	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1048_em_703	Right Right
+UN19wb_1104_em_939	Right Right Right Right
+UN19_1047_em_687	Below Right NoRel Below Below Below
+UN19_1050_em_726	Right Right
+UN19wb_1112_em_1057	Right Right
+UN19wb_1120_em_1177	Right Sup NoRel
+ISICal19_1203_em_781	Inside Inside
+UN19_1048_em_699	Right NoRel Below Below Right Inside Below Below
+UN19_1049_em_715	Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19wb_1114_em_1091	Sup NoRel Right NoRel Right Sub Below Below Right Right Sup Sup Right NoRel Right Right Sup NoRel Right NoRel Below Below Below
+UN19_1012_em_177	Right Below Below NoRel Below Below NoRel Below Below NoRel Below Below NoRel Right Right Right Right
+ISICal19_1205_em_823	Below NoRel Below Below NoRel NoRel Below NoRel Below NoRel Below Below Below NoRel Inside
+UN19_1001_em_6	Sub Below
+UN19wb_1120_em_1181	Sup NoRel Right Sup
+UN19wb_1117_em_1126	Right Right Right Right Right Right Right Right Right Right
+UN19_1042_em_603	NoRel Right NoRel Right Sup Right
+UN19_1022_em_301	Right Right Right Right NoRel Sub NoRel NoRel Inside NoRel Below Below Below NoRel NoRel Sub NoRel Right Sub
+UN19_1028_em_396	Right
+UN19_1042_em_602	Right Right Right Right
+ISICal19_1203_em_787	Right Right Sub Right Right Right Right Right Right Right
+UN19wb_1116_em_1111	Below Below Right NoRel Below Below NoRel Right Right Right Right Right
+UN19_1004_em_48	Below Below Right Sup NoRel
+UN19_1017_em_225	NoRel NoRel
+UN19_1030_em_422	Right Right Right Right Right Right Right Right Right Right Right Sub Right Right
+UN19_1040_em_578	Right Right Right Right Right Right
+UN19_1034_em_487	Sub NoRel Right Sub Sup Right Sub NoRel Right Sub NoRel
+UN19wb_1114_em_1094	Right Right Below Below Below Inside
+UN19_1046_em_669	Right Sup
+UN19_1029_em_414	Right Right Right Right Right
+UN19_1047_em_678	Sub Right Right Right NoRel Right Right Right Right
+UN19_1015_em_205	Below Below Right Sup Below Below
+UN19_1048_em_691	Right Right Right Inside Right Right Right Inside Inside Right Right Right Right Right
+UN19_1003_em_32	NoRel Below
+UN19wb_1102_em_900	Below Below Right NoRel Sub Right Right
+UN19_1023_em_320	Below Sub NoRel Right Sup NoRel Below Below Right Below Right Right Right
+UN19_1027_em_377	Right Right
+UN19_1045_em_651	Inside Right Right Below Below Right NoRel Below Above Below Below NoRel Right NoRel NoRel Below Below NoRel
+ISICal19_1203_em_783	Right Right
+UN19_1007_em_98	Sub Right Inside Inside Sub Below
+UN19wb_1119_em_1158	Right Right Right Right
+UN19_1020_em_284	Right Right
+ISICal19_1207_em_853	Right Right Right Right Right Right Sub NoRel NoRel Right Sub Below NoRel
+UN19wb_1111_em_1035	Below NoRel Below Below Below Below Below Inside NoRel Sup NoRel Right
+UN19_1015_em_198	Sub NoRel Below Below Right Sub Right Right NoRel NoRel Below Below NoRel Sub Right Right
+UN19_1016_em_214	Right Right Right NoRel Right Right Below NoRel
+UN19wb_1110_em_1030	Right Right
+UN19wb_1104_em_932	Sub NoRel Right Right Sub Right Right NoRel Right Right
+UN19_1048_em_692	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1003_em_31	Right Right Right Sub NoRel Right Right Sub NoRel Right Sub Sup Right NoRel Sup Right Sub NoRel
+UN19wb_1120_em_1182	Sub NoRel NoRel NoRel NoRel Sub Below NoRel NoRel Right NoRel Sub Below NoRel Right Sub Below NoRel NoRel Sub Below NoRel Right Sub Below
+ISICal19_1210_em_873	Sup NoRel Sup NoRel Right Sup NoRel Sup NoRel Right Right Right Right Right Sup NoRel Right Right Right Right Sup NoRel Right Right Right Right Right Right Right
+UN19_1025_em_355	Below Below NoRel Right Right NoRel Sub Right NoRel Sup NoRel
+UN19wb_1110_em_1026	Right Right Sub NoRel Right Sup NoRel Right Sup NoRel Right Sup
+UN19_1026_em_366	Sup NoRel NoRel Sup NoRel NoRel Sup NoRel NoRel Sup NoRel NoRel Sup Below NoRel Sup
+UN19_1015_em_200	Sub Right NoRel NoRel NoRel NoRel
+ISICal19_1211_em_892	Sup Right Right NoRel NoRel NoRel Below Below Below NoRel Right Below Below NoRel Right Right
+UN19_1001_em_1	Right Right NoRel Right
+UN19_1043_em_624	Right Right Right
+UN19_1024_em_338	Sup NoRel Right Right Sup NoRel Right Right Right
+UN19_1019_em_260	Right Right Right Right Right Right
+UN19_1031_em_446	Right Sub Right Right NoRel Below Below NoRel Sub NoRel Below Sub NoRel NoRel Sub NoRel NoRel Below Below
+UN19wb_1107_em_984	Sup Right NoRel Below NoRel Below Below NoRel NoRel
+UN19wb_1111_em_1048	Sup NoRel Right Sup
+UN19wb_1104_em_933	Below NoRel Right Right Below Below Below Below Right Sup Sub Below Below Below NoRel NoRel Below Below Right Below NoRel Below Below Below Below Right
+UN19_1013_em_182	Right Right Right
+UN19_1009_em_127	Right Right Right Right
+UN19_1012_em_169	Right Right Right Right Right Inside Right Right Sup Right
+UN19_1013_em_181	Right Right Right Right Right Right Right Sup NoRel
+UN19_1036_em_522	Right Right Sub NoRel Right Right Right Right Right Right Right NoRel Sub Sup NoRel Right Right Right Right Right Sup NoRel Right Right Right Right Sub Sup NoRel Right Right
+UN19_1037_em_529	Right Right Right Right Right Right Right Right Right Right NoRel Right
+UN19_1045_em_658	Right
+UN19_1038_em_546	Right Right
+UN19_1009_em_122	Right Right Right Right Right Right
+ISICal19_1205_em_815	Inside Sup
+ISICal19_1202_em_767	Below Below Above NoRel Below Sub Below Below NoRel Below NoRel Right Below Right Right Right Right Right
+UN19_1009_em_120	Sup Below Below
+UN19_1049_em_707	Right Right
+ISICal19_1201_em_762	Below Below Below Below
+UN19wb_1105_em_958	Below Below Below Below NoRel Below NoRel NoRel Right NoRel Below Below Below Below Below
+UN19_1040_em_573	Right Right Right Right Sup NoRel Inside Inside
+UN19wb_1116_em_1113	Sub NoRel NoRel Sub NoRel Sub NoRel NoRel Below Below Sub NoRel NoRel Sub Below Below Below Below Below Sub NoRel NoRel Right NoRel Right Sub NoRel
+UN19_1035_em_501	Sup NoRel Below Below Below NoRel NoRel Below NoRel Below NoRel Below Below NoRel
+UN19_1010_em_148	Right Right NoRel Below Below NoRel Right Right Right Right Right Right
+UN19_1041_em_587	Right Sup NoRel Sup NoRel Right Sup NoRel Right Sup NoRel Right Sup NoRel Sup NoRel Right Right Right Sup
+UN19_1011_em_163	Below Below Right NoRel Sub NoRel Right Right Right Right
+UN19_1025_em_346	Below Below Below Below NoRel
+UN19_1046_em_665	Sup NoRel NoRel Below
+UN19wb_1112_em_1059	Sub Inside Inside Sup
+UN19wb_1104_em_944	Sup NoRel NoRel Right Sup NoRel NoRel Right Sup Right Right Right Sup Right NoRel Right Right Right
+UN19_1017_em_232	Right Right Right Right Sub Right Right Right Sub NoRel Right
+UN19_1046_em_663	Below NoRel Below NoRel Below Below NoRel NoRel Below Right Below
+UN19_1007_em_93	Right Right Right Right Right
+UN19_1020_em_272	Right Inside Right Right
+UN19_1018_em_249	Right Right Right NoRel Below Sub Right Right Below NoRel Below NoRel
+UN19wb_1104_em_941	Right Right Sup Below Below
+UN19wb_1112_em_1053	Right Right Right Right Right
+UN19_1022_em_313	Below Right Below NoRel Below Below Below Below Inside NoRel Sup Below Below
+ISICal19_1201_em_754	Inside Sup
+UN19_1037_em_533	Below Below NoRel Right Right
+UN19wb_1120_em_1176	Right Right Inside
+UN19_1021_em_286	Right Right
+UN19wb_1116_em_1120	Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19wb_1102_em_913	Right Right Right Right Right NoRel Right NoRel Right Below Inside Below Below Below Below Below Below Below Inside Inside Right Sub Right Right Right Sup Right Right Right Right Inside
+UN19_1012_em_176	NoRel Below Below
+ISICal19_1210_em_876	Right Sub Sup Sup
+UN19wb_1121_em_1186	Right Sub Right NoRel Right Sub
+UN19_1025_em_350	Right Right
+UN19_1021_em_295	Right Right Right Right Right Right
+UN19_1020_em_275	Sub NoRel NoRel Below Right Right NoRel Sub Right Right
+UN19_1038_em_542	NoRel Below
+UN19_1023_em_329	Right Right Sup NoRel Right Right Right Sup NoRel Right Sub
+UN19_1012_em_173	Sub NoRel NoRel Below Below NoRel Below Sub Sub NoRel Below Right NoRel Right Sub Below NoRel Sup
+UN19wb_1116_em_1114	Right Right
+UN19_1037_em_534	Right Right
+UN19_1028_em_399	Right NoRel Sup Below NoRel Inside Inside Sub Below NoRel Right Sub Below
+UN19wb_1118_em_1153	Sup NoRel Right NoRel NoRel Below
+UN19_1051_em_743	Below Below Below Below Below
+UN19wb_1106_em_972	Below Below NoRel Right Right Right Right Below Inside Right Below NoRel
+UN19wb_1107_em_982	Right Right Sub
+UN19_1026_em_371	Right Right
+UN19_1034_em_489	Right Right Right Right
+ISICal19_1203_em_791	Right Sub Sup Sup
+UN19_1031_em_448	Sub Right
+UN19_1017_em_231	Right Right
+UN19wb_1106_em_965	Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1049_em_717	Right Right Right Right
+ISICal19_1211_em_898	Below Below Below NoRel NoRel Below Below
+ISICal19_1203_em_794	Right Inside
+UN19wb_1113_em_1079	NoRel Below
+UN19_1024_em_337	Below NoRel Below Sup NoRel Sup NoRel Right Below Sub Below NoRel Below Below Below Below NoRel Below Sub Below Sub Sub Below NoRel Sub Right Right Right Right Right NoRel
+ISICal19_1204_em_803	Sup NoRel NoRel NoRel
+UN19wb_1103_em_922	NoRel NoRel Below Below Below
+UN19wb_1104_em_936	Right Sub NoRel Right Right Right Right Sub NoRel Right
+UN19_1018_em_244	Below NoRel Right Below Right Right NoRel Right Right Right
+ISICal19_1209_em_861	Right NoRel Right Right Sup NoRel Right Right Sup NoRel Right Sup NoRel Sup NoRel Right Right Sup NoRel Right Sup NoRel Sup
+UN19_1048_em_704	Right Sub Right Right Right Right Sub Right Right Right Right Sub Right
+UN19wb_1114_em_1092	Right Right Sup NoRel Right Sup NoRel
+UN19wb_1119_em_1168	Right
+UN19_1031_em_437	Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1010_em_140	Below Below Below Below Sub NoRel NoRel Below Below Below Below Sub
+UN19_1018_em_254	Right Right Right Right Right Right
+UN19_1007_em_102	NoRel Below Below Below Below Below
+ISICal19_1207_em_854	Right Right Right Right Sub Right Right Right
+UN19_1049_em_713	Below Below Below NoRel Right Right Right Right Right Right Right Sup NoRel NoRel Right Right Right Right Right Right
+UN19wb_1121_em_1188	Right Right Right Right Right Sup Right Right Right Right
+UN19_1006_em_83	Below Below Below NoRel Sub NoRel Sup
+ISICal19_1209_em_864	Right Right
+UN19wb_1107_em_983	Right
+UN19_1004_em_51	Below NoRel NoRel NoRel NoRel Right Sub Below Inside Inside Right Sup NoRel
+UN19_1001_em_3	Below Below NoRel NoRel Below Below
+UN19wb_1104_em_931	Right Right
+UN19_1051_em_742	Right
+UN19_1012_em_174	NoRel Below Below Inside
+UN19_1044_em_643	Inside Sub Right Inside Right NoRel Sub Below Below NoRel Right Sub Right Right Sub Right
+UN19_1001_em_12	Right Right Sub Right Sub NoRel Right Sub Right Right
+UN19_1041_em_595	Sup NoRel NoRel Below Sup NoRel Right Right Sub Below
+UN19_1045_em_657	Right Right NoRel Sub Right Right
+UN19wb_1112_em_1052	Sup NoRel
+UN19wb_1109_em_1008	Right
+UN19_1008_em_113	Right Right
+UN19_1009_em_121	Right Right Sub Right Right Right Right Sub Right
+UN19wb_1121_em_1191	Right Sub Right Right Right Right Right Right Right Right Right Right NoRel Right Right Right Right
+UN19_1050_em_721	Right Inside Right Right Right Right NoRel Below NoRel Below NoRel Sup NoRel
+UN19_1041_em_598	Right Right
+UN19_1002_em_26	Right Right Right Right NoRel Right Inside Below Below Below Sup
+UN19wb_1121_em_1185	Right Right Sup Right Right Sup NoRel Right Inside
+UN19_1047_em_679	Right Right
+ISICal19_1206_em_826	Below Sub NoRel NoRel Below NoRel Below Below Below NoRel Sup NoRel Sub Sup Right NoRel Sup NoRel Below Below Below Below NoRel Below NoRel Below Right Right NoRel
+UN19_1024_em_342	Inside Below Below
+UN19wb_1112_em_1063	Sup NoRel Right Right Right Right Right
+UN19_1006_em_88	Inside Right
+UN19wb_1113_em_1078	Right Right NoRel Inside Inside Inside Below Below Below Right
+UN19_1040_em_582	Right Right Right Right
+UN19_1034_em_491	Sub NoRel NoRel Below NoRel Below Below NoRel Below NoRel NoRel Below Below Below NoRel NoRel Below Below Below NoRel
+UN19_1011_em_164	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1039_em_560	Right Right Sub Sup Right Right Right Inside
+UN19_1034_em_486	Right Below Below Below Below
+UN19_1039_em_563	Sub Right Right Right Right Right Right Right Right Right Right Sup Right
+UN19_1026_em_367	Sup NoRel Sup NoRel Sup
+UN19wb_1103_em_926	Below Below NoRel Below Below NoRel NoRel Sub
+UN19_1024_em_331	Sup NoRel Right Sup NoRel Right Sup
+UN19_1022_em_306	Above NoRel Below Below Below Below Below
+UN19_1030_em_420	Right Right Right
+UN19_1007_em_92	Sup Right Right Right Right Sub Right
+UN19_1001_em_5	Right Right Right
+UN19_1037_em_535	Right Sup NoRel Right NoRel Inside Inside NoRel Sup
+UN19_1017_em_228	Below NoRel Sub NoRel NoRel Right
+UN19wb_1112_em_1054	Right Right Right Right Right NoRel Right
+ISICal19_1204_em_797	Right Right Below Below Below NoRel
+UN19_1024_em_334	Below Below Below Below NoRel Right Right Sub Below Below Below
+UN19_1009_em_132	Right Sup NoRel
+UN19_1024_em_344	NoRel Below
+ISICal19_1211_em_886	Right Sub NoRel Right Right Right Sub
+UN19_1022_em_305	Right Right Right Right Right Right Right Right NoRel Right Inside Inside Right Right Right Right Right Right Right Right
+ISICal19_1202_em_768	Below Below Right Right Sup NoRel Right Right Right Right
+UN19_1009_em_133	Below Right Right Sup NoRel NoRel NoRel Right Right NoRel NoRel Right
+UN19_1013_em_187	Sub Right
+ISICal19_1210_em_883	Right Right Right Right Right
+UN19_1033_em_470	Below Below Below NoRel Sup Right Right NoRel NoRel
+ISICal19_1202_em_777	Below Below Below NoRel Right Right Sub Right Right Right Sup NoRel Right Below NoRel NoRel
+ISICal19_1206_em_836	Right NoRel NoRel Sup Right NoRel Sup NoRel Right Right Below Right NoRel NoRel Right Right Sub Right Sup NoRel
+UN19_1036_em_524	Below Below Below Right Sub Right NoRel Below Below Right
+UN19_1035_em_496	Right Right
+UN19wb_1111_em_1044	Right Right Below NoRel Below
+UN19_1050_em_724	Below Below Right Right NoRel Below NoRel Sub NoRel Below NoRel Below NoRel
+UN19_1029_em_406	Right Sub NoRel Right Sub NoRel Right Sub NoRel Right
+UN19_1013_em_193	Sub Right Right Right Right Sub Right
+UN19_1030_em_429	Right Right
+UN19wb_1116_em_1112	Right Sup
+UN19_1026_em_369	Right Inside Inside Below
+UN19_1020_em_280	Right Right Right Right Right Right Right Sub Right Right Right Right Right
+UN19wb_1107_em_981	Right NoRel NoRel NoRel Right Right Right Sup Right NoRel Right Sup NoRel NoRel Sup Right NoRel Sup Right
+ISICal19_1206_em_831	Sup NoRel Right NoRel Right Sup Right Right NoRel NoRel
+UN19_1010_em_136	Sup NoRel NoRel Sup
+UN19_1009_em_130	Right Sup NoRel Right Right Right Right
+UN19_1013_em_188	Right Inside Sup Right Below
+ISICal19_1202_em_770	Right Right NoRel
+UN19_1021_em_294	Right Right Right
+UN19_1048_em_698	Below NoRel Below Right
+UN19_1003_em_39	Sub NoRel Below Below NoRel NoRel Inside Inside NoRel NoRel
+UN19_1049_em_711	Right Right Right Right
+UN19wb_1104_em_943	NoRel Below Below
+UN19_1004_em_50	Right NoRel NoRel Below Below
+UN19_1036_em_521	Above NoRel Right NoRel Right Right Below NoRel Below Below NoRel Below Right Right NoRel
+ISICal19_1210_em_877	Below Below Below NoRel Below Below
+UN19_1015_em_195	Sup NoRel Below Below Below Below Sub NoRel NoRel Below NoRel Below Below Below Below Sub NoRel Right Right Right Sup NoRel NoRel
+UN19wb_1118_em_1149	Right Right NoRel Right
+UN19_1002_em_20	Sub Sup Sub Right Right Sup NoRel Right Below NoRel Right Right Right Right Sup NoRel NoRel Sup NoRel Right Right Right Right Sub Sup NoRel Right Sub Sup Right
+ISICal19_1202_em_766	Sub NoRel NoRel Below NoRel Below NoRel Below Below Below Below NoRel Below Sub
+UN19wb_1112_em_1062	Below Sup NoRel NoRel Below Sup NoRel Below Below Below Below Sup NoRel Sup
+UN19_1047_em_686	Sup Right Right Right Right Sub NoRel Right Right
+UN19_1046_em_660	Right Right Right Right Right Right Right Right
+UN19wb_1110_em_1033	Right Sub Sup NoRel Right Right Sub NoRel NoRel NoRel Right Sub Right Right Right
+UN19_1027_em_384	Right Right NoRel Sub NoRel Below Below NoRel Below
+UN19_1044_em_631	Right Right Sup NoRel Right Right Sub Sup NoRel Right Right Sub Right Sup
+UN19_1011_em_152	Right Sup NoRel Right NoRel Right Right Right Right Right Right
+UN19_1043_em_623	Right Sup NoRel Right Right Right Right Right Right
+ISICal19_1205_em_813	NoRel Right NoRel Right Sup Below Below NoRel Below Below Below NoRel Right Right Sup
+UN19_1023_em_317	Sup Right NoRel Right Sup Right NoRel Right Sup Right NoRel Right
+ISICal19_1201_em_753	Sub Below Sub Right Sub NoRel NoRel Right Sub NoRel NoRel Right
+UN19_1025_em_349	Sup NoRel Right Sup NoRel Right Sup NoRel Inside Inside NoRel Right Sup
+UN19_1051_em_746	Below Right NoRel Right Sup NoRel NoRel Below Below Below Right NoRel Sub Below NoRel Sup Right Right NoRel Sup
+UN19wb_1112_em_1055	Right Right
+ISICal19_1207_em_846	Sub NoRel Right Sub Right Right Right Right Sup NoRel Right Right Right Right Right Sup NoRel Sup NoRel Right Right NoRel Right
+UN19_1050_em_725	Right Right Sub NoRel Right Right NoRel Right Right Right Right Right Sub NoRel Right Right Right Right Right Right Right Right Sub NoRel Right Sub NoRel Right
+UN19_1044_em_641	Sub NoRel NoRel Below Below Right Right Right Inside Right Right Right
+UN19_1019_em_264	Right Right Right Right Right Right Right Right Right Right
+UN19_1027_em_385	Below NoRel Right NoRel Below Sup NoRel Below Below Below NoRel Below Below Below Below NoRel Right Right Right Right Right Right Right Right Right
+UN19_1016_em_217	Right Right Right Sub Right Right Right Right Right Sub
+UN19_1021_em_291	Right Below Right NoRel Below Below Right Below NoRel Right Right
+UN19_1020_em_274	Sub Right Sup NoRel Right NoRel Right Sup NoRel NoRel
+UN19_1028_em_392	NoRel Right Sub Right NoRel Sub Below Below NoRel NoRel Sub Right NoRel NoRel Below Below NoRel
+ISICal19_1209_em_857	Below NoRel Right NoRel Right Right NoRel Right Below Sup Sub
+UN19wb_1118_em_1154	Below Below Right Below NoRel Right NoRel Sup Below Below Below Below NoRel
+UN19_1005_em_73	Right Right Right
+UN19wb_1106_em_960	Sub Right Right NoRel Right Right NoRel NoRel Below Right Below Below NoRel NoRel Below Sup Right Below Below Below
+UN19wb_1106_em_963	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Sub Right Right Right Right Right Right Right Right Right
+UN19_1016_em_210	Right Right Right Inside Right
+ISICal19_1210_em_884	Right Right Right Right Right NoRel NoRel Below Below Right Sup NoRel NoRel NoRel Below Below NoRel Sup NoRel Sub Sup NoRel
+UN19wb_1103_em_928	Right Right
+ISICal19_1203_em_780	Below Below NoRel Right Right Right Right Right Right Right Sup NoRel
+UN19wb_1120_em_1175	Below Below NoRel NoRel Below Below
+UN19_1042_em_612	Right Right Right Right
+UN19_1023_em_325	Right Inside
+UN19_1008_em_111	Right NoRel
+ISICal19_1202_em_778	Right NoRel Below Below NoRel Right
+UN19_1034_em_488	Right Right NoRel Right Right Right Right Right NoRel NoRel Below NoRel Below NoRel Below Below Below Below NoRel Below Inside Right Below NoRel
+UN19wb_1119_em_1160	Below NoRel Sub NoRel Right Below NoRel Sub Below NoRel NoRel
+UN19wb_1102_em_903	Sup NoRel NoRel Below Below Below Below NoRel Right Sup NoRel Right Right Right Below Below NoRel
+UN19_1011_em_158	Right Inside NoRel Sup
+UN19wb_1103_em_921	Right NoRel Below NoRel Below Below NoRel Right Right
+ISICal19_1204_em_807	Sup Right Right Right Right Right Right Right Right Right Right
+UN19_1033_em_478	Inside Right Right NoRel Sub NoRel NoRel Right Inside Inside Below NoRel Right Sub Below
+ISICal19_1209_em_856	Right Right
+UN19_1048_em_694	Below Below Below Inside
+UN19_1041_em_594	Below Right Right Sup Right Sup NoRel Inside Right Below Right Right Sup Right Right NoRel Sup
+UN19_1037_em_536	Below NoRel Right
+ISICal19_1211_em_894	Below Below
+UN19_1032_em_453	Right Right
+ISICal19_1201_em_764	Right Right Right Right Sub NoRel Right Sub NoRel Right Sub Sup Right Sub
+UN19wb_1110_em_1020	Right Right
+UN19_1023_em_326	Right Right
+UN19_1007_em_97	Inside NoRel Below Below Below
+UN19_1033_em_469	Right Right Right Right Sub Right Right Right
+UN19_1007_em_99	Sup Right Sub Below NoRel Below Below Below NoRel Right Right Below Below Below Sup Right
+UN19_1035_em_506	Sup NoRel Right Right Right Right Right
+UN19wb_1112_em_1064	Sub NoRel Below Below Below
+UN19wb_1119_em_1155	Sub Right Below Right Below Below Below NoRel Right Below NoRel Below NoRel Sup
+UN19_1051_em_745	NoRel Below
+ISICal19_1204_em_800	Below NoRel Below Below NoRel Right NoRel NoRel Below Below NoRel
+UN19wb_1102_em_909	Right Right Below Right NoRel NoRel Below Below Right Right Right Right Sup Right NoRel Right Right
+UN19wb_1110_em_1031	Below Below NoRel Below Below NoRel Below Below
+UN19_1039_em_566	Right Right Right Right Right
+UN19_1038_em_541	Sub NoRel Sup NoRel Right Sub Right Sup NoRel Right Sub NoRel Right Right Sub
+UN19wb_1107_em_977	Inside Inside Right Sub Right Right Right Right Below NoRel Right Right Right Inside Inside Right Right
+UN19wb_1107_em_980	Below Below Below Below NoRel NoRel NoRel Below Below Below NoRel Below Below NoRel Below
+UN19wb_1121_em_1193	Right Right Right Right Right Right Right Right
+UN19_1035_em_503	Right Right Right Right Sup Inside Right Right
+UN19_1013_em_186	Sub Right Right Right Right Right Right Right
+UN19wb_1108_em_1004	Right Below Below Below NoRel Below Below Below Below
+UN19wb_1105_em_954	Right Right Right Right Right Right Right Right
+UN19_1033_em_479	Below Below Below NoRel Right Right Right Right Sub Right Right
+UN19_1045_em_650	Inside Sup NoRel NoRel
+UN19_1017_em_230	Right Right
+UN19_1028_em_400	Right Right Right Right Right Sub Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right NoRel Right Right Right Right Right Right Right Right Right Right Right Inside
+UN19_1032_em_452	Right Right Right
+UN19wb_1115_em_1106	Right Right Right Right Right
+UN19_1001_em_13	Sup NoRel Sup NoRel Sup NoRel Sup NoRel NoRel
+UN19_1002_em_25	Right Below Right NoRel Sub Sup Right
+UN19wb_1105_em_953	Below Below Sup NoRel Below Below Sup NoRel Sup Below Below
+UN19_1026_em_372	Right Right
+UN19_1020_em_271	Below NoRel Below Below NoRel Right Right Right Below Below Below NoRel Sup NoRel NoRel Below Below NoRel NoRel Right NoRel NoRel Below Below NoRel NoRel
+UN19_1042_em_611	Right Right
+UN19wb_1111_em_1036	Right Right Right
+ISICal19_1201_em_758	Below NoRel Right NoRel Right NoRel Right Sub NoRel Right Right Sub Right Right Right Sub NoRel Right Right Sub Sup Right Below Right Right Right NoRel Right Sub NoRel Right Right Sub Right
+UN19wb_1102_em_905	Sub Right NoRel NoRel Right Sup NoRel Right NoRel Right Right Below NoRel Right Sub Below NoRel NoRel Right Sub Below NoRel
+ISICal19_1207_em_841	NoRel Below Below Below Below
+ISICal19_1206_em_832	Right Right NoRel Below Below NoRel NoRel
+UN19_1006_em_77	Right Right Right
+UN19_1029_em_409	Right NoRel NoRel Right Below Below NoRel NoRel Sub Right Right
+UN19_1050_em_722	Sub NoRel NoRel Below Right Sub Below Right Right NoRel Sub
+UN19_1051_em_749	Sup NoRel
+UN19_1004_em_46	Right Right Right Right Right Right Right Right Right Right
+UN19_1018_em_240	Right Right NoRel Right
+UN19_1011_em_161	NoRel Below Below
+UN19_1030_em_431	Sup NoRel Right Sup
+ISICal19_1204_em_798	Right Right Right Right Right Right Right Right Right Right NoRel Right Right Right
+UN19_1044_em_636	Below Below Below NoRel Right
+UN19wb_1110_em_1027	Right Below Right NoRel Right Right Right Right Right Right Right
+UN19_1042_em_608	NoRel Below Below Below
+UN19_1024_em_336	Right Right Right Right
+UN19wb_1116_em_1110	Sub Below Below Below Right Below
+UN19_1035_em_508	Inside Inside Inside Right Right
+UN19wb_1102_em_901	Right Right Right Right Right Right Right Right Right Right Right
+UN19_1026_em_363	Above NoRel Below Right Below Below Below Below
+UN19_1043_em_628	Right Right Right Right Right Right Right Right Right Right Right
+UN19_1025_em_348	NoRel Below
+ISICal19_1211_em_896	Inside Right Right NoRel Right Right Sup NoRel Right
+UN19wb_1118_em_1147	Right Right Right Right Right Sub Right Right
+ISICal19_1211_em_893	Below Below NoRel Sup Right
+UN19wb_1102_em_910	Below Sup NoRel NoRel
+UN19_1006_em_78	Below NoRel Below Below Below
+ISICal19_1211_em_895	Right Sup Below Below NoRel Sup Below Below
+UN19_1021_em_292	Right Right Right Right Right
+UN19_1048_em_700	Right Sup NoRel Sup NoRel Right Right Sup NoRel Sup NoRel Right Right Right Right Sup Right Right NoRel Sup NoRel Right
+UN19wb_1121_em_1190	Right Right
+UN19_1048_em_695	Right Right Right Right NoRel Below Below Below Below Below NoRel NoRel Below
+UN19_1017_em_235	Right Right Below NoRel Sub Right Right Right
+UN19_1045_em_647	Sup NoRel NoRel Below Sub Sup NoRel Sup
+UN19_1050_em_727	Right Right
+UN19wb_1121_em_1198	NoRel Below Below NoRel Below Below Below Below NoRel NoRel Below Below Below
+UN19wb_1105_em_946	Right Right
+UN19_1034_em_481	Right Right Right Right Right Sub Sup
+UN19_1006_em_86	Below Below NoRel NoRel Below Below Below Below Below Below Below Below
+UN19_1043_em_621	Right Right
+UN19_1010_em_147	Right Right
+UN19_1006_em_79	Right Right
+UN19wb_1109_em_1018	Sup NoRel Right Right
+UN19_1039_em_559	Right Right Below Below
+UN19wb_1113_em_1070	Right Right Below Sup Sub NoRel Sub Sup
+UN19wb_1116_em_1115	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right NoRel Sup Right Right Sub NoRel
+ISICal19_1211_em_888	Right Right
+UN19wb_1117_em_1132	Right Right Right Right Right Right Sup Right Right Right Right Right
+UN19wb_1109_em_1019	Sup NoRel Right Sup NoRel Right Sup NoRel Right Sup
+UN19_1029_em_416	Inside Right Right NoRel NoRel Below NoRel Below Below Below Below
+UN19_1002_em_24	Sup Right Right Right Right Sup
+UN19wb_1118_em_1144	Sub Below NoRel Right NoRel Right NoRel Sub NoRel Right NoRel NoRel Right Right
+UN19_1022_em_311	Right Right Inside
+ISICal19_1206_em_833	NoRel Below Below Inside NoRel Sup Sub NoRel Right
+UN19wb_1106_em_973	Right Right Right Right Right Right Right Sub Right Right Right Right Sub Right Right Right Right Right
+UN19_1027_em_381	Right Sup NoRel Right Right NoRel NoRel Right Right Right Sup NoRel Right NoRel Right Right Sup
+UN19_1032_em_464	Right NoRel Right Sup NoRel Sup NoRel Inside Right Sub Sup NoRel Sup
+UN19_1044_em_638	Sub Below Below Below Below NoRel Below Below Inside Below
+UN19_1038_em_554	Sub NoRel Sub Right NoRel Below Below NoRel Below Below NoRel Sup Below Below Right Sub Right Inside NoRel NoRel Below Below Right Right Right NoRel Right Sub NoRel NoRel Below Below NoRel Right NoRel Below Below NoRel NoRel Right Sub Right Right Right
+UN19wb_1104_em_942	NoRel Below Below Below Sup
+UN19_1020_em_279	Right NoRel NoRel Right Sup NoRel Right Sup NoRel Right Sup NoRel NoRel Right
+UN19_1016_em_215	Right Right Right Right Right
+UN19_1036_em_512	Right Right NoRel Right Right Sub Right Right Right
+UN19wb_1106_em_967	Right Right Right Right Right Sub NoRel Right Right Right Right Right Right Right
+UN19_1022_em_314	Right Right Right
+UN19wb_1112_em_1060	Right Sub
+UN19wb_1106_em_968	Right Right Right Right Right Right Right Right Right Right Inside Right Right Right Right Right
+ISICal19_1201_em_759	Right Sub
+UN19wb_1115_em_1095	Right Right Sup NoRel Right Right Right Sup NoRel Right Right Right Sup NoRel Right
+UN19wb_1103_em_918	Right Right Right Sup NoRel Below
+UN19_1029_em_417	Right Right
+UN19_1037_em_539	Right Right Right Right
+UN19wb_1114_em_1090	Sub Right Right NoRel Right Sub Right Right Right NoRel Right Sub
+UN19_1040_em_572	Below Below Below NoRel Inside Right Right Right Right Right Right
+UN19wb_1103_em_917	Right NoRel NoRel Below Sup NoRel Sup Below Below NoRel NoRel Sup NoRel Below Sup NoRel Sup NoRel Below NoRel NoRel Below Below Below Right
+UN19_1020_em_282	Right Right
+UN19_1031_em_443	Right NoRel Below Below NoRel Below Inside Inside
+UN19_1010_em_139	Right Right Inside Right NoRel Sup
+ISICal19_1210_em_871	Right Right Right Right Right
+UN19_1016_em_220	Right Right Sup NoRel Right Sup NoRel Right Right Right Sup Sup NoRel NoRel Sup NoRel Right Right Sub Right Right Right Right
+UN19_1001_em_9	Right Right Right Right Right Right Right Right Right
+UN19wb_1103_em_925	Right Right Right
+UN19wb_1103_em_924	Inside Inside
+UN19_1048_em_696	Below NoRel Below Below Below Below Below NoRel
+UN19_1047_em_680	Right Right Right Sub NoRel Right NoRel Right Sub Right Right Sub Right Sub NoRel Right Right Right Right Right Right Right Right NoRel Right Sub NoRel Right Sub Right Sub Right Sub Right Right Sub Right Sub NoRel Inside Right Sub Right
+UN19_1037_em_528	Below Right Right NoRel Below Above Below NoRel Below Below Below Below Below Below Below NoRel NoRel Below Below Below Below Below Below Below Below Below Below NoRel Below Right
+UN19_1046_em_664	Sub Below Below Below Below Below
+UN19_1049_em_716	Right Right Sub Right Right Right Right Right Sup NoRel Right Right Right Sup Right NoRel Sup
+UN19_1042_em_600	Sup Sub Right NoRel Below Sup NoRel Below Below Below Below NoRel Below NoRel Sub Sup Right NoRel Below Below Below Below NoRel Sup NoRel Sub NoRel
+UN19_1046_em_661	Sub Below Below Below NoRel Below NoRel Below Below Below NoRel Right Below Below NoRel NoRel
+UN19wb_1105_em_956	NoRel Below Below Below
+UN19wb_1110_em_1021	Sub NoRel Below Below Below NoRel NoRel Below Below Below Below Below NoRel Sup
+UN19_1026_em_361	Right Right Right Right Right Right
+UN19_1044_em_639	Right Right Sub Right Right Right Right Sub Right Right Right Sub Right Right Right Right Sub Right Sup
+UN19_1036_em_513	Right Sub Right Right Right Right Right Right Right Right
+UN19_1043_em_625	Right Inside Inside Right Right Right Right
+UN19wb_1121_em_1196	Right Right
+UN19_1030_em_430	Sub Below Right Sub NoRel Below NoRel Inside Below Below Below Below Below Inside NoRel NoRel Right Right Right Right Right Right Right Right Right
+ISICal19_1207_em_848	Right Right Right NoRel Below Below Right NoRel Right NoRel Below Below
+UN19_1029_em_411	Below Below
+UN19wb_1108_em_990	Below NoRel Right Right Right Right Right
+UN19_1042_em_613	Below Below Right NoRel Right Right Right Right
+UN19wb_1113_em_1067	Right NoRel Below Below Right Below Right Right Right
+UN19_1022_em_312	Right Right Right Right NoRel Below Below Below Right Inside Right Right Below Below Below Sub Sup NoRel Right NoRel NoRel Right Right NoRel Below Below Right Sup NoRel Right
+UN19wb_1113_em_1065	Below Right Right Right Sub NoRel Sub Right Right Right Sub NoRel Sub Right Right Right Sub NoRel Right NoRel Right Right Sub NoRel NoRel Right
+ISICal19_1207_em_852	Right Right
+UN19_1013_em_180	Right Right Right Right Right
+UN19_1035_em_509	Inside Sub Right Right Right
+UN19_1033_em_467	Sub Sup NoRel NoRel Sup NoRel Right Sup NoRel Right Right Right Right
+UN19wb_1120_em_1180	Right NoRel Below Below Inside Right Right Sup NoRel Right Right Sup NoRel
+UN19_1026_em_360	Below Below Below Below Below
+UN19_1051_em_747	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1028_em_393	NoRel Below Below
+UN19wb_1108_em_1002	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1019_em_263	Sup NoRel Right Sup NoRel Sup
+UN19wb_1108_em_994	Right Right Right
+UN19wb_1109_em_1013	Right Sub Right Sup Sub Right Sup NoRel Right NoRel NoRel Right Right
+UN19wb_1119_em_1156	Right Sup NoRel Right NoRel Sup NoRel Below Below Below Below NoRel NoRel Below Below Below NoRel
+UN19_1026_em_370	Right Right
+ISICal19_1207_em_844	Right Right Right Right
+UN19_1012_em_168	Right Inside Right Right Inside
+UN19wb_1105_em_950	Right Right Right
+UN19_1051_em_738	Right Right
+UN19_1023_em_319	Right Right Right Below Below
+ISICal19_1209_em_867	Below NoRel Below Below Below NoRel NoRel Below Sup Right Below NoRel Below Below NoRel Sub NoRel Sup NoRel Below
+UN19_1041_em_585	Right Sup NoRel Right Right Right Right Sup Right Sup NoRel Right
+UN19_1050_em_734	Right NoRel Right NoRel NoRel Below Inside Below Below Inside Inside Below Below
+UN19_1005_em_71	Right Sub Sup Right Sup NoRel Below
+UN19wb_1107_em_985	Right Right Right Right Right Sub
+UN19wb_1116_em_1122	Inside NoRel Below Below Below
+UN19_1025_em_359	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1012_em_170	NoRel Below
+UN19_1039_em_561	Sub NoRel Right Sup NoRel Sup NoRel Right Inside Inside Right Right Sup Right Sup
+UN19wb_1114_em_1093	Sub Right NoRel Right Sup NoRel Right NoRel Right Below NoRel Right
+UN19_1045_em_648	Right Right Right Sub NoRel NoRel Sub NoRel NoRel Right Sub NoRel NoRel Sub NoRel NoRel Right Sub
+UN19wb_1115_em_1104	Right Right Sub Right
+UN19_1021_em_298	Right Right Right Right Right Right NoRel Right Right Right Sub Right Right Right Right Right Right
+ISICal19_1209_em_869	Inside Right Sup Right NoRel Right Right Right Right
+UN19wb_1102_em_904	Below Right Inside NoRel NoRel Below Sub Below NoRel Below NoRel Inside Inside Right Right
+UN19_1010_em_141	Sub Right Right Right Right Right Right Right Right Right Right Right Sup NoRel Right
+UN19_1016_em_219	Below Below Below Inside Below Below NoRel Right
+UN19_1021_em_293	Right Sub Right
+UN19_1033_em_475	Right Right Right Right Inside Sup NoRel Below
+UN19wb_1118_em_1143	Right Right Right Right Right Right
+UN19_1018_em_246	Below Below Right Right NoRel Below Below Right NoRel Below Below NoRel NoRel Right
+ISICal19_1211_em_897	Below Below Below Above NoRel NoRel Right Below NoRel Right Below NoRel NoRel
+UN19_1008_em_108	Below Right Right NoRel Below Below NoRel Right Right
+UN19_1032_em_456	Right Right Right
+UN19_1007_em_94	NoRel Below
+UN19_1007_em_104	Right Right
+UN19wb_1105_em_951	Right Right Right
+UN19_1033_em_473	Sub Right Sup Right NoRel Right Sup Right Right Right Right NoRel Right Sup Right NoRel Right
+UN19wb_1111_em_1041	Right Right Right Right Right NoRel Below NoRel Right Right Sub Right Right Right
+UN19wb_1102_em_908	Sub Right Right Right Right Sup NoRel Right Right Sup NoRel NoRel Sup Sup NoRel Sup
+UN19wb_1119_em_1161	Right Right Right Right Right Right
+UN19_1006_em_87	Below Right Right Right Right Right Sub Below NoRel Right Inside Right Below NoRel Right Sub Below
+UN19wb_1118_em_1146	Sup Right NoRel NoRel Sup Sup Sub Below NoRel NoRel Below NoRel Sup NoRel NoRel NoRel
+UN19_1046_em_666	Sub NoRel Right Right Right Sup Right
+UN19_1021_em_287	Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1021_em_288	Below Below Below Below Right Right
+UN19_1037_em_526	Right Right Right Right Right Right Sub Right Right Right Right Sub Right
+ISICal19_1201_em_755	Right Right Right Right Right Sub Right Sup Sup NoRel Sup
+ISICal19_1202_em_769	Inside Right Right Right Sup NoRel Right
+UN19_1004_em_55	Right Right NoRel Right Inside Right Sup
+ISICal19_1205_em_821	Right Sub NoRel Right Right NoRel Right
+UN19_1027_em_389	Sub NoRel Right Right Right Right Right Sub NoRel
+UN19_1007_em_96	NoRel Below NoRel Below Below NoRel Below NoRel Below Below
+UN19_1030_em_433	Right Right Right
+UN19_1017_em_226	Sup NoRel Sup NoRel Right Sup Sub NoRel NoRel Right Right Right Right Sub Right Sub Right Right Right Right Right Sup NoRel Right Right Right Right Right Right Right Right Right
+UN19_1048_em_690	Inside Below Below Below Below
+UN19_1038_em_551	Right Right
+UN19wb_1109_em_1007	Below Sub Right NoRel NoRel Below Right Sub NoRel Right
+UN19_1015_em_197	Below Below Below Right NoRel Sub Right Right Right NoRel
+UN19_1030_em_421	Below Below Below NoRel Below Right Below Below Below NoRel Sup Right
+UN19_1008_em_107	Right NoRel Below Below NoRel
+ISICal19_1204_em_806	Below Below Below Below NoRel NoRel Right Sup NoRel NoRel Right Sup NoRel
+UN19_1046_em_671	Sub NoRel NoRel Below Below Below Inside
+UN19_1043_em_618	Right Right Right Right Right Right
+UN19_1025_em_356	Right Right Right Right Right Right
+ISICal19_1205_em_817	Below Right Below Below Below NoRel NoRel Below Below Below Below
+UN19_1050_em_732	Right Right
+UN19_1019_em_266	Right
+UN19_1039_em_558	Below Below Below NoRel Right Sup NoRel Below Below Below NoRel Right Right Right Right Right Sup NoRel Right Right Right Right
+UN19_1040_em_570	Sub Right Right Sub NoRel Right
+UN19_1040_em_576	Right Right Right Right Right Sub Below NoRel NoRel NoRel Right Sub Below NoRel Right Right Right Sub NoRel NoRel NoRel Below Right Sub NoRel NoRel Right Right
+UN19_1009_em_123	Below Below Below Below NoRel Sub NoRel Below Below NoRel NoRel Sup Below Below
+UN19_1042_em_604	Right Right
+UN19_1045_em_652	Sub NoRel NoRel Right Right Sub Sup NoRel NoRel NoRel NoRel NoRel Right NoRel Sub NoRel NoRel NoRel NoRel
+ISICal19_1205_em_812	Sup Right
+UN19_1038_em_553	Right Right
+UN19_1002_em_22	Below NoRel NoRel NoRel Right Right Right Right Right Sup Right Sub
+UN19_1045_em_656	Right Sub NoRel
+UN19_1033_em_468	Right Right
+UN19_1006_em_89	Right NoRel Below Below NoRel NoRel Below Below
+UN19_1023_em_323	Sup NoRel Below Below Below NoRel Sup NoRel Below Below Below
+UN19wb_1120_em_1179	Right Right Right Right Right Right Inside Right Right Right Right Right Right Right Right Right Inside Right Right
+UN19_1028_em_395	Sup NoRel NoRel Below Below NoRel NoRel NoRel Right Sup NoRel Sup
+UN19_1043_em_626	Sup NoRel Sup Right Right
+UN19_1020_em_276	Below Below Below NoRel Right Right Sup NoRel Right Right Right Sup NoRel Right Right Right NoRel Right Right Right
+UN19_1012_em_166	Right Inside
+UN19wb_1120_em_1172	Sup NoRel Right Right Sup Right Right Right Right Right
+UN19_1001_em_10	Right Right Right Right Right Sup NoRel Right Right Sub Right Sup NoRel Right
+ISICal19_1202_em_773	Right Right Right Right Right
+UN19_1035_em_507	Below Sub Sup
+UN19_1012_em_171	Right Right
+UN19_1017_em_234	Inside Below Below
+UN19_1002_em_16	Right
+UN19_1013_em_194	Inside Right Right Right Right Sup NoRel Right Right Right Right Right Sup NoRel
+UN19_1004_em_49	Right Right
+UN19wb_1120_em_1183	NoRel Below Below Inside
+UN19wb_1109_em_1010	Right Right Sup Right Right Right NoRel Right Right Sup Right NoRel Right
+UN19_1004_em_54	Sub Below Right NoRel Below Below NoRel Below NoRel Right NoRel
+UN19wb_1115_em_1099	Right Right Right Right Right Right Sup NoRel Right Right Right Right Right Right Right Right Right Right Right Right
+UN19wb_1106_em_962	Sub Right Right NoRel Sub Right NoRel Right Sub Right
+UN19_1032_em_462	Right NoRel NoRel Below Below
+ISICal19_1202_em_774	Right Right Right
+UN19_1046_em_662	Below NoRel Right Right Right Sup Right Below NoRel Right Right Sup NoRel Right NoRel Below NoRel Right Right Sup NoRel Sup Right
+ISICal19_1207_em_843	Right Right Right Right Right Right Right Right
+UN19_1021_em_299	Right NoRel Right Right Sub NoRel Right Right Right Right Sub Sup NoRel Sup Right Right Sub NoRel Right NoRel Sup Right Sub NoRel Sub Right
+UN19_1005_em_65	Right Sub Right Right Right Right Right Right Right Right
+UN19wb_1119_em_1169	Right NoRel Below Right Sup NoRel Sup
+UN19_1030_em_424	Sub NoRel Below Below Inside
+UN19wb_1108_em_999	Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1021_em_296	Right Right Right Right
+UN19_1044_em_633	Right Right Below NoRel Sub NoRel Sup Right Right
+ISICal19_1209_em_860	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1002_em_17	Right Right Right Right Right
+UN19_1015_em_204	Right Right Right Right Right Right Below Inside Right Right Inside Inside Right Right Right Right Right Below Inside Right Right Right
+UN19wb_1115_em_1097	Right Sup Right NoRel NoRel Inside Right Right Right Right Right Right Right Sup Right Right Right Right
+UN19wb_1117_em_1129	Right Right
+UN19wb_1114_em_1082	Right Right Right Right Right Right Right Right Right Right
+UN19wb_1102_em_906	Below Below NoRel NoRel Below Below
+UN19wb_1117_em_1130	Right Right Right Right Right Right Right Right Right Right Right
+UN19_1045_em_659	Right Right
+UN19_1021_em_297	Right Right Right Sub Right Inside
+UN19_1051_em_735	Right Right Right Right Right Right Right Right Right Right Right Right Right
+ISICal19_1203_em_790	Sup NoRel Right NoRel
+ISICal19_1205_em_818	Right Right Right Right Right Right Right Right Right Right Right
+ISICal19_1201_em_760	Below Below Below
+ISICal19_1203_em_792	Right Right Sub NoRel Right Sub NoRel Right Sub
+UN19wb_1104_em_940	Below Below Right NoRel Right Right
+UN19wb_1108_em_992	Sup Right Right Right Sub NoRel Sub Sup Right Right Sub Sup NoRel Sup Right NoRel Sub Sup Sub Right Sup Right Sub Sup Sub Right
+UN19_1032_em_463	Right Right
+UN19wb_1106_em_971	NoRel Below Below
+UN19_1021_em_289	Right Right
+UN19wb_1110_em_1028	Sub NoRel NoRel Below Below Right NoRel Sub Right Right
+ISICal19_1210_em_880	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1027_em_387	Right Below Sub Below Below Below
+UN19_1040_em_574	Right Right Right Right Right Right Right Right Right Right
+ISICal19_1207_em_851	Sup NoRel Right Right Sup NoRel Right Right Right
+UN19wb_1113_em_1072	Right NoRel NoRel Below NoRel Sub Right Right Sup Right
+UN19wb_1117_em_1131	Inside Sup NoRel Right Sub Right Right Right Sup NoRel NoRel Sup
+UN19wb_1116_em_1116	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Sub Right Right Right Right Right Right Right Right
+UN19_1022_em_310	Right Inside
+ISICal19_1201_em_752	Right Right Right Right Sup
+UN19_1033_em_477	Right Below
+UN19_1008_em_105	Below Below Right NoRel Sub Sup
+UN19_1050_em_731	Below Below NoRel Right Right Right Right Right Right Right
+UN19_1038_em_544	Right Sub Sup Right Right Sub NoRel Right Right Right Right Sub Sup Right
+UN19wb_1107_em_988	Right Right Right Right Right
+UN19wb_1118_em_1141	Below Below Below Below Below Below
+UN19wb_1108_em_996	Below Right Below Right Right Below Sub NoRel Sup
+UN19_1041_em_599	Below Below NoRel Right Right
+UN19_1046_em_667	Right Right Sub NoRel Sub Sup Right Right Sub NoRel Sub
+UN19wb_1121_em_1199	Right NoRel Right Right Right Right Right NoRel Right Right Right Right
+UN19_1005_em_72	Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1013_em_189	NoRel Below Below Below Below
+UN19_1001_em_11	Right Right Right Right
+UN19_1043_em_629	Right Right
+UN19wb_1109_em_1017	Right Right
+UN19_1045_em_653	Below Below NoRel Right Sup NoRel
+UN19wb_1107_em_978	Right Right Inside Inside Right
+UN19_1028_em_401	Right Right Inside Right NoRel Below Below NoRel Right Right Right Right Sub Right
+UN19_1028_em_403	Right Sub Right Right Right Right Right Right
+UN19_1013_em_185	Right Right
+UN19_1032_em_460	Sub Right Right NoRel Below Below Below NoRel Right NoRel NoRel Below Below Right
+UN19wb_1111_em_1042	Right Right Inside Sup NoRel Sup
+UN19wb_1106_em_964	Right Right Right Right Right Right Right Right Inside Inside Right
+UN19_1032_em_451	Below NoRel NoRel Below Below Below Below NoRel NoRel NoRel Below Right Below Below Below Below NoRel
+UN19wb_1102_em_914	Right Right Right Right Right
+UN19_1005_em_67	Right NoRel Sup NoRel Right Inside Inside NoRel Right Sup
+UN19_1019_em_268	Below Right Right NoRel Below Right NoRel Below Below Below Below Below NoRel Right Right NoRel Right Right NoRel Sub
+UN19_1018_em_253	Sub NoRel Sup NoRel Sub Inside Inside Right Sup Sup NoRel Sub Sup
+ISICal19_1204_em_809	Sub NoRel Right Right Right NoRel Sup Below Below Below Below Below
+UN19_1029_em_407	Sup Right Right NoRel Right Right
+ISICal19_1203_em_782	Sup Right Right Right Below Below NoRel Right Below Below NoRel
+UN19_1017_em_229	Right Right
+ISICal19_1209_em_859	Right Right Right Right
+UN19wb_1113_em_1069	Right Right Right
+UN19_1010_em_144	Sub Below NoRel Sup Below NoRel Sup Below
+UN19_1041_em_591	Right Right Right Sup Below Below NoRel NoRel Right Right NoRel Below Below NoRel
+UN19wb_1118_em_1150	Right NoRel Below Below NoRel Below NoRel Below Below Sup NoRel NoRel Below Below NoRel NoRel NoRel Below Below Sup NoRel NoRel Below Below NoRel
+UN19_1025_em_352	Sup NoRel NoRel NoRel NoRel
+UN19_1003_em_33	Right Right
+UN19wb_1110_em_1032	Right Sub NoRel
+UN19wb_1115_em_1109	Right Right Right
+UN19_1047_em_676	Right Right Inside Inside Right Right
+UN19wb_1116_em_1121	Below Below Right NoRel Right Right Right Right Right Inside
+UN19_1040_em_577	Right Right Right NoRel Below Sup NoRel Below Below Below Below Below NoRel Below NoRel
+UN19_1015_em_209	Right NoRel NoRel NoRel NoRel Sub NoRel Sub Sub NoRel Sup NoRel Right Right NoRel NoRel Right Sub NoRel NoRel Right NoRel Sub NoRel NoRel Sub NoRel Right NoRel Right
+UN19_1006_em_76	Right Sup NoRel Right Sub Right Inside Below NoRel Below
+UN19wb_1114_em_1083	Sub Right Right Right Right Right Right
+ISICal19_1210_em_882	Right Right Right Right Right Right Right Right Right Sup NoRel Right
+UN19wb_1114_em_1089	Sub Sup Right Right Right Right
+UN19_1049_em_706	Right Sup Right Right NoRel Sup
+UN19_1043_em_622	Right Right Right
+UN19_1039_em_557	Right Right Right Sup Right NoRel Right Sup NoRel Right Below Right
+UN19wb_1116_em_1124	Right NoRel Right Right Sup NoRel NoRel Right Inside Inside Sup NoRel Sup
+UN19_1013_em_191	Sup Right Right NoRel Right Right Right Inside Inside
+ISICal19_1209_em_855	Right Sub NoRel Right Right Right Right Right Right Right Right Right Right NoRel Sup Right Right Right Right Right Right Right
+UN19_1016_em_213	Right Right Sub Right Right Right Right Right
+UN19_1016_em_224	Right Right
+UN19wb_1105_em_959	Inside Right Right Sup NoRel NoRel Right Right NoRel NoRel Sup NoRel NoRel NoRel
+UN19_1028_em_402	Right Right
+UN19wb_1107_em_989	Right Right Right Right Right Right Right Right Right Right Inside Right Right Right Right Right
+UN19wb_1102_em_907	Right Right Right Right Sup Below Below
+UN19wb_1121_em_1195	Right Right
+UN19_1023_em_328	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1025_em_354	Right NoRel Right Inside Inside Sup
+UN19_1007_em_95	Right Right Right Right Right Sub Right Right Sup Right Right Right Right Right Right Sub Right NoRel Sub Right Right Right Right Right Right NoRel Right NoRel Sub Right NoRel Right Right Right Right Sup NoRel Sub Right NoRel Right Right Right Right Sup
+UN19_1044_em_642	Right Right
+UN19_1003_em_44	Right Right Sup NoRel Below Right Right Sup NoRel Right Right
+UN19wb_1109_em_1015	Right Right
+UN19_1034_em_492	Below NoRel Below NoRel Below NoRel NoRel NoRel NoRel NoRel NoRel Sup
+UN19wb_1121_em_1189	Right Right Right Right Right Right Right Right Right Right Sup Right Right Below NoRel NoRel Inside Below Below Below Below Below Inside Right
+UN19_1005_em_66	Sub NoRel NoRel Below Below Below Inside NoRel Sup Sub Inside Inside Right Right Sup
+UN19_1022_em_308	Sub Right Right Right Sub Right NoRel Right
+UN19_1051_em_748	Sup NoRel Right Sup NoRel Right Sup
+UN19_1035_em_497	Below Right NoRel Below Below Right
+UN19_1025_em_353	Right NoRel NoRel Inside Below NoRel Right Right Right Right Right Right
+UN19_1048_em_697	Right Right
+UN19_1001_em_7	Below Right Sub NoRel NoRel Below Sub Right
+UN19_1015_em_202	Below Below Below NoRel Sub Below Right Right NoRel Sup
+ISICal19_1207_em_847	Sup NoRel Right Sup
+ISICal19_1209_em_858	Right Right Right Right Sup Right Right Inside Right
+UN19_1031_em_441	Sub Right Right Right Sub NoRel Right Sub
+UN19wb_1114_em_1085	Below Below NoRel NoRel NoRel Sup Below Below NoRel Below Sup NoRel Right Below Sup NoRel Sub
+UN19wb_1118_em_1148	Right Right Sub NoRel Right Right NoRel Below NoRel Sub Sup Below Right NoRel Below Sub
+UN19_1043_em_619	Right Right Sup NoRel Right Sup
+UN19_1022_em_304	Below NoRel Right Right Right Right Right Right Right Right Right Right
+UN19wb_1104_em_938	NoRel Below Below Below
+UN19_1004_em_53	Right Right
+UN19_1036_em_515	Sub NoRel Right Sub Right Sub NoRel Right Inside NoRel Sub NoRel
+UN19_1033_em_471	Sub Right Sub Right Sub Right Sub Right Sub NoRel Sub
+UN19_1030_em_428	Sup NoRel Right Sup NoRel Right Sup NoRel Right
+UN19_1010_em_138	Right Right Right NoRel Right Below Below Below NoRel NoRel Right NoRel Right Below Below Below NoRel
+UN19_1032_em_459	Right Right Right Right
+UN19wb_1106_em_969	Below Below Below NoRel Right Right NoRel Sub Right Right Right Right Right NoRel Sub Right Right
+UN19_1033_em_476	Below NoRel Sub Below Right Below Below Below NoRel NoRel Sub Below Below Below Below Below
+UN19wb_1110_em_1023	Right Right Right
+UN19wb_1104_em_930	Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+UN19wb_1103_em_929	Right Right Right Right Right Right Right Right Sup NoRel Right Sub Right Right Right Right
+UN19_1008_em_112	Inside
+UN19wb_1116_em_1123	Right Right Right NoRel NoRel Right Right Right Right Right Right Right Right Right Right Right
+UN19wb_1118_em_1140	Right Right Sup Right Right Sup Below Below Below Right
+UN19_1023_em_315	Sub Right NoRel Sub Right Right Right Sub Right
+UN19wb_1114_em_1081	Sup NoRel
+UN19_1006_em_75	Right Right Right Right NoRel Right Right NoRel Right Right
+UN19_1003_em_41	Right Right Right Right
+UN19_1029_em_408	Right Right Right Right Inside
+UN19_1003_em_35	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Sub Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1009_em_124	Right Right Right
+ISICal19_1210_em_875	Right Right Right Right Sup Right
+ISICal19_1203_em_786	Sup NoRel Right Sup NoRel Right Right Sup
+UN19_1022_em_302	Sub Right NoRel Sup Right Right NoRel NoRel Sup Right Sub NoRel NoRel Sup Right Right NoRel NoRel
+UN19_1050_em_728	Right Right Right Right Right
+UN19_1010_em_142	Right
+UN19wb_1117_em_1136	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right
+ISICal19_1205_em_810	Right NoRel Below NoRel Sub NoRel Right Right
+UN19wb_1108_em_1001	Right Sub Right Right Sup Right Right Right Right NoRel Right Right Right Right Right Right Right Right
+ISICal19_1210_em_878	NoRel Below Inside Below
+ISICal19_1203_em_784	Right Right Sup Right Right Right Sup NoRel
+UN19_1006_em_85	Below Below Below NoRel Right Right Right
+UN19wb_1111_em_1046	Right NoRel Below Below Right Right Below Below Below
+UN19wb_1119_em_1157	Sup NoRel Right Sup NoRel Right Sup Right Right
+ISICal19_1205_em_820	NoRel Below Below Right Right Sup
+UN19_1018_em_247	NoRel Below Below Below Below Below
+ISICal19_1206_em_839	Right Right Right Right Right
+UN19_1047_em_689	NoRel Below Below Below Sup NoRel NoRel Right NoRel Below Below Below Below Sup NoRel Sup
+UN19_1042_em_606	Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1030_em_425	Below Below Below NoRel Sup NoRel
+UN19_1005_em_69	Right Right Sup NoRel Right Right Sup
+UN19wb_1113_em_1075	Below NoRel Below Below Below Below Below Right
+UN19wb_1109_em_1009	Right Right NoRel Right Right Right Sub NoRel Sup Right Right Sub Right Right Right Right Sub NoRel Sup NoRel Right
+UN19wb_1111_em_1040	Sup Below Inside Below Below Below
+ISICal19_1203_em_785	Right Right Right Below Below Below NoRel Right NoRel Below Below
+UN19_1006_em_80	Right NoRel Inside Inside Below NoRel Sub Right Below Below Below NoRel Below NoRel NoRel Below Below Right
+ISICal19_1207_em_849	Right Right Right
+UN19_1035_em_502	Right Sub NoRel Right Sub Right Right Right Right Right Right Sub
+UN19_1038_em_547	Sub Below Below Below NoRel Sub Inside Inside Sup NoRel Below Sub NoRel Above NoRel NoRel Above NoRel Right Below Below NoRel Below NoRel Sup Right NoRel NoRel Sub Sub Right
+UN19_1029_em_405	Right Sup NoRel Below Below NoRel
+UN19wb_1109_em_1005	Sup NoRel Sup NoRel NoRel Right Sup NoRel Sup
+UN19_1047_em_682	Below Below NoRel NoRel Right Sup NoRel Right Sub Sup NoRel NoRel Right Right Right NoRel Right Right
+UN19_1044_em_640	Sup NoRel Right Right Right Right Right Right Right Right Right Right Right Right Sup NoRel
+UN19_1016_em_222	Right NoRel Right Right Right Right Right Right
+UN19_1047_em_677	Right Right Inside Below Below
+UN19wb_1118_em_1145	Right Sup NoRel Right Inside
+UN19_1051_em_737	Right Right Right Right Right Right Right Right Right Right Right
+UN19wb_1116_em_1118	Below NoRel Sub Right
+UN19_1010_em_143	Right Right
+UN19wb_1117_em_1134	Below Below NoRel Right Right Sup Below Below
+UN19wb_1108_em_1003	Right Right Sub Right NoRel Right Right Sub NoRel Right Right NoRel NoRel Below NoRel
+UN19wb_1118_em_1152	Right Right Right Right Sup Right Right NoRel Right Right Right Right Right
+ISICal19_1206_em_827	Below NoRel Sup NoRel Right NoRel Right NoRel Below Right NoRel Sup NoRel
+UN19wb_1115_em_1105	Right Right Sup Right NoRel Sup Right
+UN19_1004_em_45	Inside Right Right Right Right Right Sup NoRel Sub NoRel Right Right Right Right Sup NoRel Right Sup NoRel Right Sup NoRel Right Right Sup Sub NoRel Sup NoRel
+UN19_1017_em_236	Right Right Right Right Right
+UN19wb_1110_em_1022	NoRel Below Below
+UN19wb_1104_em_935	Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Right Sub
+UN19_1025_em_345	Right Right Right Right Right
+UN19_1001_em_8	Below Below NoRel Right Right
+UN19_1027_em_375	Right Right Right Right Right
+UN19_1047_em_684	Inside Right Right Sup Right NoRel Right
+ISICal19_1206_em_829	NoRel Below
+UN19_1038_em_549	Right Right Right Right Sub Right Right Sub
+ISICal19_1209_em_862	Below Below
+ISICal19_1205_em_816	Inside Right NoRel NoRel Below Inside Right NoRel Inside Inside NoRel
+UN19_1040_em_575	Right Sup Right Right NoRel Right Right Right Sup
+ISICal19_1205_em_819	Right Sup NoRel
+UN19wb_1111_em_1045	Right Right Right Right Right
+UN19_1009_em_129	Right Right Right Right Right Right Right Right Right Right Right Right
+ISICal19_1209_em_868	Right Right NoRel Right Right Right
+UN19_1043_em_617	Below Right Right Right Right NoRel NoRel Below Below Below Below Right NoRel Right
+UN19wb_1121_em_1194	NoRel Below Below Below Below
+UN19wb_1110_em_1029	Right NoRel
+UN19_1023_em_322	Right Right
+UN19_1039_em_564	Right NoRel Sup Right
+ISICal19_1204_em_808	Sub NoRel Right Right Right Right Right Sub
+ISICal19_1204_em_805	Below Below NoRel Right Right NoRel Inside Right Right Inside Right Right Below
+UN19wb_1114_em_1087	Right Right Right Sub
+UN19_1006_em_84	Inside Right Right Inside Right Right Right
+UN19_1002_em_18	Right Right Right Right Sub Right Right Right Right Right Right Right NoRel Below NoRel NoRel Right Sub Right Right Right Right
+UN19_1045_em_655	Right Right Right Right
+UN19_1016_em_218	Right Right
+UN19_1047_em_681	NoRel Below Below NoRel NoRel NoRel Right Inside NoRel Sub
+UN19_1002_em_21	Sub NoRel Below Below Below
+UN19wb_1103_em_923	Inside Below Below
+UN19_1015_em_208	Right Sub NoRel Right Right Sub NoRel Right Sub Right NoRel NoRel
+UN19wb_1111_em_1047	NoRel Below Below Below
+UN19_1017_em_237	Below Below NoRel NoRel NoRel Sub NoRel NoRel Right Below
+ISICal19_1205_em_811	NoRel Below NoRel Below Below Below Below Below
+UN19wb_1120_em_1174	Sup NoRel Below Below Below NoRel Right Right Sup NoRel Below Below Below NoRel
+UN19wb_1113_em_1074	Inside NoRel Sup Right Right
+UN19_1035_em_505	Right Right Right Right Right Right Right Right Right
+UN19_1038_em_548	Right NoRel NoRel NoRel NoRel Right Right Right Sub NoRel Right Sub NoRel Right Sub NoRel Right Sub NoRel Right Right Right Right Right Right Right Right
+ISICal19_1211_em_885	Right Right
+UN19_1012_em_167	Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1008_em_114	Right Sup NoRel Right Below NoRel
+UN19_1032_em_454	Below Below Right NoRel Right Right Right
+UN19wb_1119_em_1166	Sup NoRel Right Right
+UN19wb_1102_em_911	Below NoRel Below Sup NoRel NoRel Sup NoRel Right Below Below Right
+ISICal19_1202_em_779	NoRel Below
+UN19_1011_em_162	Right NoRel Right Right Right
+UN19_1018_em_248	Sub Right NoRel Below Below Right Sub Below Right NoRel NoRel Below Below Right Inside Right Right
+UN19wb_1110_em_1025	Right Right
+UN19_1003_em_42	NoRel Below Below Below Inside
+UN19_1036_em_517	Right NoRel Sub NoRel Below
+UN19_1025_em_357	Right Right Right Sup NoRel Sup Sub Right Right Sup Right Sup Below Inside NoRel Right Sup NoRel Sup NoRel Right Right Sup NoRel Sup
+UN19_1005_em_62	Right Sup NoRel Right Right
+UN19_1003_em_30	Sub Right Right Right Right Inside Inside
+UN19_1011_em_156	Sup Right Right Right NoRel NoRel Sub NoRel Right Right Right Right Sub Sup Right Right
+UN19_1050_em_730	Right Sup NoRel Sup Right Right Inside Inside Sup
+UN19_1043_em_627	Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1005_em_61	Right Inside Right NoRel Right Sup NoRel Right Right Right Right Right
+UN19wb_1121_em_1187	Sub Below NoRel Sub Right Sup NoRel Sup Right Sub NoRel NoRel
+UN19wb_1110_em_1024	Sup NoRel Right Right Sup NoRel Sup NoRel Right NoRel Right Right Sup NoRel Sup
+UN19_1024_em_341	Right Right Right Right Right Right Right Right Right Right Right Right
+UN19_1041_em_592	Sub Below NoRel Sub
+UN19wb_1107_em_975	Right Right Right Right Right Sub NoRel Right Right Right Right Right Sub Right Right Right Right Right Right
+UN19_1029_em_413	Right Right Sub Sup Right Sub
+UN19_1005_em_60	NoRel NoRel NoRel Right NoRel Below Below Below NoRel NoRel Below Below Below
+UN19_1009_em_125	Right Right
+UN19_1049_em_710	Sub NoRel NoRel Below Below Below Sup NoRel NoRel Below Below Below Below Right Right Right NoRel Below Below Below NoRel Right
+UN19_1016_em_216	Sup NoRel Right Sup NoRel Right Right Right NoRel
+UN19_1048_em_693	Right Right Right Right Inside
+UN19_1039_em_565	Right Right NoRel Below Below
+UN19_1002_em_19	Right Right Right Right Right Sup Right NoRel
+UN19_1030_em_432	Sub Right Right Sub Right Right Sub Right Sub Right Right Right
+UN19_1013_em_183	Right Sub NoRel Below Below Below Sup NoRel Below Below Below NoRel NoRel Below Below Below Right
+UN19_1047_em_688	Right Inside
+ISICal19_1203_em_788	Right Right Right Right Right Right Right Right Right
+ISICal19_1201_em_763	Sup NoRel NoRel Sup
+UN19_1031_em_449	Below Right Below NoRel Below Below NoRel Below Right Below
+UN19_1029_em_412	Right Right
+UN19_1038_em_543	Below Right Right Right NoRel Right Right NoRel Below Inside Right Below Below Below Below Below Above NoRel Right Right Sup Right NoRel Right Right NoRel NoRel NoRel Below Below Below Below Below Below NoRel NoRel Right NoRel
